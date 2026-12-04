@@ -2,541 +2,510 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:hawaii-appleseed.github.io,2026:feeds/honolulu.xml</id>
   <title>Bill Tracker — Honolulu</title>
-  <updated>2026-12-02T16:15:08+00:00</updated>
+  <updated>2026-12-04T16:15:15+00:00</updated>
   <link rel="self" href="https://hawaii-appleseed.github.io/Tracker/feeds/honolulu.xml"/>
   <link rel="alternate" href="https://hawaii-appleseed.github.io/Tracker/"/>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-284/2026-12-02T16:15:08+00:00</id>
-    <title>New: RES26-284 (Honolulu) — INTRO</title>
-    <updated>2026-12-02T16:15:08+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3927"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO THE TRANSFER OF FUNDS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3927"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill011-26/2026-11-30T16:15:09+00:00</id>
-    <title>BILL011(26) (Honolulu): MAYOR → PUBLISH</title>
-    <updated>2026-11-30T16:15:09+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3603"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO AFFORDABLE HOUSING INCENTIVES.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Requires the HLM to submit semiannual reports detailing all types of incentives, along with the total amount and value of each incentive, received by every affordable housing project that has received one or more incentives from the City, State of Hawaii, and federal government, if applicable.&lt;/p&gt;
-&lt;p&gt;Status: MAYOR → PUBLISH&lt;/p&gt;
-&lt;p&gt;Latest action: Final reading notice published in the Honolulu Star-Advertiser.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3603"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill040-26/2026-11-30T16:15:08+00:00</id>
-    <title>BILL040(26) (Honolulu): MAYOR → PUBLISH</title>
-    <updated>2026-11-30T16:15:08+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3752"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO REAL PROPERTY TAXATION.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Temporarily entitles the owner of certain owner-occupied condominium units to a real property tax home exemption. Applies retroactively to the tax year beginning July 1, 2025, and thereafter.&lt;/p&gt;
-&lt;p&gt;Status: MAYOR → PUBLISH&lt;/p&gt;
-&lt;p&gt;Latest action: Final reading notice published in the Honolulu Star-Advertiser.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3752"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-283/2026-11-27T16:15:10+00:00</id>
-    <title>New: RES26-283 (Honolulu) — INTRO</title>
-    <updated>2026-11-27T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3926"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO THE TRANSFER OF FUNDS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3926"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-282/2026-11-27T16:15:10+00:00</id>
-    <title>New: RES26-282 (Honolulu) — INTRO</title>
-    <updated>2026-11-27T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3925"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;NAMING LIFEGUARD STAND 2A AT WAIKĪKĪ BEACH IN HONOR OF RALPH "BUSTER" WALLWORK.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3925"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-281/2026-11-27T16:15:09+00:00</id>
-    <title>New: RES26-281 (Honolulu) — INTRO</title>
-    <updated>2026-11-27T16:15:09+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3924"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;INITIATING AN AMENDMENT TO THE REVISED CHARTER OF THE CITY AND COUNTY OF HONOLULU 1973 (AMENDED 2017 EDITION), AS AMENDED, RELATING TO THE CHARTER COMMISSION.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3924"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-280/2026-11-27T16:15:09+00:00</id>
-    <title>New: RES26-280 (Honolulu) — INTRO</title>
-    <updated>2026-11-27T16:15:09+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3923"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT OF TRAVEL, LODGING, MEALS, AND RELATED EXPENSES VALUED AT $1,987.79 TO THE CITY FROM ABUNDANCE NETWORK EDUCATION FOR COUNCILMEMBER TYLER DOS SANTOS-TAM TO PARTICIPATE IN THE
-ABUNDANT ELECTED FELLOWSHIP PROGRAM’S IN-PERSON TRAINING IN WASHINGTON, D.C.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3923"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill066-26/2026-11-27T16:15:08+00:00</id>
-    <title>New: BILL066(26) (Honolulu) — INTRO</title>
-    <updated>2026-11-27T16:15:08+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3922"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO PUBLIC TRANSIT.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Amends transit fares for individuals with extremely low incomes (Low-Income Transit Fare Program) by expanding eligibility, allowing for a more streamlined application process, expanding verification methods, and simplifying and standardizing the renewal process.&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3922"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-279/2026-11-25T16:15:08+00:00</id>
-    <title>New: RES26-279 (Honolulu) — INTRO</title>
-    <updated>2026-11-25T16:15:08+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3921"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT VALUED AT $1,728.07 TO THE CITY FROM THE OKINAWA LIFESAVING ASSOCIATION FOR THE HONOLULU OCEAN SAFETY DEPARTMART CHIEF TO TRAVEL TO OKINAWA, JAPAN, TO PARTICIPATE IN OFFICIAL OCEAN SAFETY EXCHANGE AND PARTNERSHIP ACTIVITIES FROM OCTOBER 12-16, 2026.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3921"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-278/2026-11-25T16:15:08+00:00</id>
-    <title>New: RES26-278 (Honolulu) — INTRO</title>
-    <updated>2026-11-25T16:15:08+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3920"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT OF GIFT BAGS VALUED AT $2,500 TO THE CITY FROM HOPE WORLDWIDE AND O'AHU CHURCH OF CHRIST TO HONOR FIRST RESPONDERS AND REMEMBER THOSE WHO LOST THEIR LIVES ON SEPTEMBER 11, 2001.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3920"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-277/2026-11-25T16:15:08+00:00</id>
-    <title>New: RES26-277 (Honolulu) — INTRO</title>
-    <updated>2026-11-25T16:15:08+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3919"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;URGING THE STATE OF HAWAIʻI DEPARTMENT OF HEALTH TO CONTINUE TO INVESTIGATE THE PUBLIC HEALTH AND ENVIRONMENTAL IMPACTS OF THE SEPTEMBER 2026 WAIAWA, PEARL CITY, JUNKYARD FIRE AND COORDINATE WITH THE STATE OF HAWAIʻI DEPARTMENT OF THE ATTORNEY GENERAL TO ENFORCE APPLICABLE LAWS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3919"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill011-26/2026-11-25T16:15:07+00:00</id>
-    <title>BILL011(26) (Honolulu): Returned approved.</title>
-    <updated>2026-11-25T16:15:07+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3603"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO AFFORDABLE HOUSING INCENTIVES.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Requires the HLM to submit semiannual reports detailing all types of incentives, along with the total amount and value of each incentive, received by every affordable housing project that has received one or more incentives from the City, State of Hawaii, and federal government, if applicable.&lt;/p&gt;
-&lt;p&gt;Latest action: Returned approved.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3603"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill040-26/2026-11-25T16:15:07+00:00</id>
-    <title>BILL040(26) (Honolulu): Returned approved.</title>
-    <updated>2026-11-25T16:15:07+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3752"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO REAL PROPERTY TAXATION.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Temporarily entitles the owner of certain owner-occupied condominium units to a real property tax home exemption. Applies retroactively to the tax year beginning July 1, 2025, and thereafter.&lt;/p&gt;
-&lt;p&gt;Latest action: Returned approved.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3752"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill065-26/2026-11-25T16:15:06+00:00</id>
-    <title>New: BILL065(26) (Honolulu) — INTRO</title>
-    <updated>2026-11-25T16:15:06+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3918"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO REAL PROPERTY TAXATION.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Amends the requirements for the historic residential real property dedicated for preservation exemption to provide that historic residential real property may not be used as a transient vacation unit. Applies to tax years beginning July 1, 2028; provided that historic residential real properties that have already been approved prior to the effective
-date of the ordinance will continue for the duration of the approved or renewed 10-year period, but may only be renewed if such properties comply with ROH Section 8-10.19 as it reads on the date of renewal.&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3918"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-199/2026-11-20T16:15:12+00:00</id>
-    <title>RES26-199 (Honolulu): INTRO → PSE</title>
-    <updated>2026-11-20T16:15:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-199/2026-12-04T16:15:15+00:00</id>
+    <title>RES26-199 (Honolulu): PSE → CCL</title>
+    <updated>2026-12-04T16:15:15+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3830"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;URGING THE HONOLULU POLICE DEPARMENT TO CONDUCT COMPREHENSIVE FIREARMS TRACING USING THE ETRACE SYSTEM AND ENHANCE CRIME GUN INTELLIGENCE THROUGH THE DEVELOPMENT OF RELATED DASHBOARDS AND PLATFORMS, TRAINING, AND DATA ANALYTICS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → PSE&lt;/p&gt;
-&lt;p&gt;Latest action: CR-335(26)
-Reported out for adoption.&lt;/p&gt;
+&lt;p&gt;Status: PSE → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3830"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-215/2026-11-20T16:15:12+00:00</id>
-    <title>RES26-215 (Honolulu): CCL/PH → PSE</title>
-    <updated>2026-11-20T16:15:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-215/2026-12-04T16:15:15+00:00</id>
+    <title>RES26-215 (Honolulu): PSE → CCL</title>
+    <updated>2026-12-04T16:15:15+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3849"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;AUTHORIZING THE USE OF OVERT VIDEO MONITORING IN THE CITY AND COUNTY OF HONOLULU TO PREVENT AND DETER GENERAL CRIMINAL ACTIVITY AND ACHIEVE THE LEGITIMATE LAW ENFORCEMENT OBJECTIVE AND LEGITIMATE PUBLIC PURPOSE OF ENSURING A SAFE AND SECURE 2026 HONOLULU MARATHON EVENT.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: CCL/PH → PSE&lt;/p&gt;
-&lt;p&gt;Latest action: CR-336(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
+&lt;p&gt;Status: PSE → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3849"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-232/2026-11-20T16:15:12+00:00</id>
-    <title>RES26-232 (Honolulu): INTRO → ZON</title>
-    <updated>2026-11-20T16:15:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-232/2026-12-04T16:15:15+00:00</id>
+    <title>RES26-232 (Honolulu): ZON → CCL</title>
+    <updated>2026-12-04T16:15:15+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3868"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;GRANTING A SPECIAL MANAGEMENT AREA MAJOR PERMIT TO ALLOW FOR THE CONSTRUCTION OF A NEW SINGLE-UNIT DWELLING WITH A DETACHED GARAGE, A JACUZZI, A NEW INDIVIDUAL WASTEWATER SYSTEM, AND TERRACE IMPROVEMENTS IN KAHALA, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → ZON&lt;/p&gt;
-&lt;p&gt;Latest action: CR-328(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
+    <content type="html">&lt;p&gt;&lt;strong&gt;GRANTING A SPECIAL MANAGEMENT AREA MAJOR PERMIT TO ALLOW FOR THE CONSTRUCTION OF A NEW SINGLE-UNIT DWELLING, DETACHED GARAGE, AND EXTERIOR IMPROVEMENTS; AND INSTALLATION OF AN INDIVIDUAL WASTEWATER SYSTEM IN KĀHALA, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ZON → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3868"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-231/2026-11-20T16:15:12+00:00</id>
-    <title>RES26-231 (Honolulu): INTRO → ZON</title>
-    <updated>2026-11-20T16:15:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-231/2026-12-04T16:15:15+00:00</id>
+    <title>RES26-231 (Honolulu): ZON → CCL</title>
+    <updated>2026-12-04T16:15:15+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3867"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;GRANTING A SPECIAL MANAGEMENT AREA MAJOR PERMIT TO ALLOW FOR THE CONSTRUCTION OF A NEW SINGLE-UNIT DWELLING IN WAIʻANAE, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → ZON&lt;/p&gt;
-&lt;p&gt;Latest action: CR-327(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
+    <content type="html">&lt;p&gt;&lt;strong&gt;GRANTING A SPECIAL MANAGEMENT AREA MAJOR PERMIT TO ALLOW FOR THE CONSTRUCTION OF A NEW SINGLE-UNIT DWELLING AND CONCRETE DRIVEWAY IN WAIʻANAE, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ZON → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3867"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-237/2026-11-20T16:15:12+00:00</id>
-    <title>RES26-237 (Honolulu): INTRO → ZON</title>
-    <updated>2026-11-20T16:15:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-237/2026-12-04T16:15:15+00:00</id>
+    <title>RES26-237 (Honolulu): ZON → CCL</title>
+    <updated>2026-12-04T16:15:15+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3874"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;AUTHORIZING THE MAYOR OR THE MAYOR'S DESIGNEE TO ENTER INTO A PRE-DEVELOPMENT AGREEMENT BETWEEN THE CITY AND COUNTY OF HONOLULU AND CENTRE URBAN REAL ESTATE HAWAIʻI, LLC AND ENTER INTO A GROUND LEASE BETWEEN THE CITY AND COUNTY OF HONOLULU AND CARDINAL ALA WAI LLC TO DEVELOP AN AFFORDABLE RENTAL HOUSING PROJECT AT 1615 ALA WAI BOULEVARD, HONOLULU, OʻAHU, HAWAIʻI 96815, AND IDENTIFIED AS TAX MAP KEYS (1) 2-6-011:033 AND 036 (por.).&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → ZON&lt;/p&gt;
-&lt;p&gt;Latest action: CR-329(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
+&lt;p&gt;Status: ZON → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3874"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-239/2026-11-20T16:15:12+00:00</id>
-    <title>RES26-239 (Honolulu): INTRO → PSE</title>
-    <updated>2026-11-20T16:15:12+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3879"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AUTHORIZING THE CHIEF OF POLICE OF THE HONOLULU POLICE DEPARTMENT TO APPLY FOR AND TO ENTER INTO AN AGREEMENT WITH THE BUREAU OF JUSTICE ASSISTANCE, U.S. DEPARTMENT OF JUSTICE, FOR FUNDS FROM THE EDWARD BYRNE MEMORIAL JUSTICE ASSISTANCE GRANT PROGRAM FY2026 LOCAL SOLICITATION.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → PSE&lt;/p&gt;
-&lt;p&gt;Latest action: CR-337(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3879"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-242/2026-11-20T16:15:12+00:00</id>
-    <title>RES26-242 (Honolulu): CCL/PH → PSE</title>
-    <updated>2026-11-20T16:15:12+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3878"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;CONFIRMING THE APPOINTMENT OF BRANDY MCDOUGALL TO SERVE ON THE COMMISSION ON CULTURE AND THE ARTS OF THE CITY AND COUNTY OF HONOLULU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: CCL/PH → PSE&lt;/p&gt;
-&lt;p&gt;Latest action: CR-339(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3878"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-240/2026-11-20T16:15:11+00:00</id>
-    <title>RES26-240 (Honolulu): CCL/PH → PSE</title>
-    <updated>2026-11-20T16:15:11+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3876"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;CONFIRMING THE APPOINTMENT OF KEOLA RAPOZO TO SERVE ON THE COMMISSION ON CULTURE AND THE ARTS OF THE CITY AND COUNTY OF HONOLULU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: CCL/PH → PSE&lt;/p&gt;
-&lt;p&gt;Latest action: CR-338(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3876"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-246/2026-11-20T16:15:11+00:00</id>
-    <title>RES26-246 (Honolulu): INTRO → ZON</title>
-    <updated>2026-11-20T16:15:11+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3883"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;PROPOSING AN AMENDMENT TO CHAPTER 21, REVISED ORDINANCES OF HONOLULU 2021 (THE LAND USE ORDINANCE), RELATING TO LARGE DWELLING UNITS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → ZON&lt;/p&gt;
-&lt;p&gt;Latest action: CR-330(26)
-Reported out for adoption.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3883"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-249/2026-11-20T16:15:11+00:00</id>
-    <title>RES26-249 (Honolulu): INTRO → PSE</title>
-    <updated>2026-11-20T16:15:11+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3886"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT FROM THE HONOLULU ZOOLOGICAL SOCIETY TO THE CITY, VALUED AT $195,845.66, FOR THE INSTALLATION OF A NEW WATER FILTRATION SYSTEM FOR THE ELEPHANT HABITAT POOLS, INCLUDING THE REMOVAL OF THE OLD SYSTEM.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → PSE&lt;/p&gt;
-&lt;p&gt;Latest action: CR-340(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3886"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-257/2026-11-20T16:15:11+00:00</id>
-    <title>RES26-257 (Honolulu): INTRO → PSE</title>
-    <updated>2026-11-20T16:15:11+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3894"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT FROM THE HONOLULU ZOOLOGICAL SOCIETY TO THE CITY, VALUED AT $2,800, FOR THE REGISTRATION, ACCOMMODATION, AND AIRFARE EXPENSES FOR DR. JILL YOSHICEDO (HONOLULU ZOO VETERINARIAN) TO ATTEND THE ZOO HOOFSTOCK TRIM PROGRAM VET COURSE IN COLUMBUS, OHIO, FROM OCTOBER 17-23, 2026.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → PSE&lt;/p&gt;
-&lt;p&gt;Latest action: CR-342(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3894"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-254/2026-11-20T16:15:11+00:00</id>
-    <title>RES26-254 (Honolulu): INTRO → PSE</title>
-    <updated>2026-11-20T16:15:11+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3893"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT FROM THE HONOLULU ZOOLOGICAL SOCIETY TO THE CITY, VALUED AT $2,677, FOR THE REGISTRATION, ACCOMMODATION, AND AIRFARE EXPENSES FOR BRIAN JUOZATIS (HONOLULU ZOO VETERINARY TECHNICIAN) TO ATTEND THE ASSOCIATION OF ZOO VETERINARY TECHNICIANS CONFERENCE FOR CONTINUING EDUCATION AND PROFESSIONAL DEVELOPMENT IN NASHVILLE, TENNESSEE, FROM SEPTEMBER 25-30, 2026.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → PSE&lt;/p&gt;
-&lt;p&gt;Latest action: CR-341(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3893"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-268/2026-11-20T16:15:11+00:00</id>
-    <title>RES26-268 (Honolulu): INTRO → ZON</title>
-    <updated>2026-11-20T16:15:11+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3909"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO THE 2027 HAWAIʻI STATE ASSOCIATION OF COUNTIES' LEGISLATIVE PACKAGE.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → ZON&lt;/p&gt;
-&lt;p&gt;Latest action: Postponed to a date and time to be determined by the Committee Chair.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3909"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-266/2026-11-20T16:15:11+00:00</id>
-    <title>RES26-266 (Honolulu): INTRO → PSE</title>
-    <updated>2026-11-20T16:15:11+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3908"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT OF THANKSGIVING DAY MEALS VALUED AT $21,000 TO THE CITY FROM THE HONOLULU FIREFIGHTERS FOUNDATION (HFF) FOR ON-DUTY HONOLULU FIRE DEPARTMENT (HFD) PERSONNEL.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → PSE&lt;/p&gt;
-&lt;p&gt;Latest action: CR-343(26)
-Reported out for adoption.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3908"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-267/2026-11-20T16:15:11+00:00</id>
-    <title>RES26-267 (Honolulu): INTRO → PSE</title>
-    <updated>2026-11-20T16:15:11+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3907"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT FROM THE HONOLULU ZOOLOGICAL SOCIETY TO THE CITY, VALUED AT $27,600, FOR MCCLURE INTERNATIONAL CONSULTING LLC TO PROVIDE PROFESSIONAL ANIMAL MANAGEMENT AND HUSBANDRY CONSULTING SERVICES TO THE HONOLULU ZOO, WITH SPECIALIZED EXPERTISE IN ELEPHANT CARE AND WELFARE.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → PSE&lt;/p&gt;
-&lt;p&gt;Latest action: CR-344(26)
-Reported out for adoption.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3907"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-263/2026-11-20T16:15:11+00:00</id>
-    <title>RES26-263 (Honolulu): INTRO → PSE</title>
-    <updated>2026-11-20T16:15:11+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3904"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;URGING THE CITY ADMINISTRATION TO WORK WITH COMMUNITY ORGANIZATIONS AND THE STATE OF HAWAIʻI TO INITIATE A PILOT PROGRAM TO PROVIDE SAFE AND SECURE STORAGE FACILITIES FOR INDIVIDUALS EXPERIENCING HOMELESSNESS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → PSE&lt;/p&gt;
-&lt;p&gt;Latest action: Postponed to a date and time to be determined by the Committee Chair.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3904"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-273/2026-11-20T16:15:10+00:00</id>
-    <title>RES26-273 (Honolulu): INTRO → ZON</title>
-    <updated>2026-11-20T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3914"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDING RESOLUTION 16-11, CD1, AS AMENDED BY RESOLUTION 17-320, AS FURTHER AMENDED BY RESOLUTION 24-273, CD1, TO EXTEND THE DEADLINE TO COMMENCE CONSTRUCTION OF THE HALE MOENA AFFORDABLE RENTAL HOUSING PROJECT IN KAPOLEI, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → ZON&lt;/p&gt;
-&lt;p&gt;Latest action: CR-334(26)
-Reported out for adoption.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3914"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-272/2026-11-20T16:15:10+00:00</id>
-    <title>RES26-272 (Honolulu): INTRO → ZON</title>
-    <updated>2026-11-20T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3913"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDING RESOLUTION 22-291, CD1, FD1, TO EXTEND THE DEADLINE TO COMMENCE CONSTRUCTION OF THE KEAWALAU AFFORDABLE RENTAL HOUSING PROJECT IN WAIPAHU, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → ZON&lt;/p&gt;
-&lt;p&gt;Latest action: CR-333(26)
-Reported out for adoption.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3913"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-271/2026-11-20T16:15:10+00:00</id>
-    <title>RES26-271 (Honolulu): INTRO → ZON</title>
-    <updated>2026-11-20T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3912"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDING RESOLUTION 22-260, CD1, AS AMENDED BY RESOLUTION 24-236, CD1, TO EXTEND THE DEADLINE TO OBTAIN SUBDIVISION APPROVAL FOR THE
-NANAIKEOLA SELF-HELP HOUSING PROJECT IN WAIʻANAE, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → ZON&lt;/p&gt;
-&lt;p&gt;Latest action: CR-332(26)
-Reported out for adoption.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3912"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-270/2026-11-20T16:15:10+00:00</id>
-    <title>RES26-270 (Honolulu): INTRO → ZON</title>
-    <updated>2026-11-20T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3911"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AUTHORIZING EXEMPTIONS FROM CERTAIN REQUIREMENTS RELATING TO THE KŪMELEWAI HALE AFFORDABLE RENTAL HOUSING PROJECT IN MILILANI, O’AHU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → ZON&lt;/p&gt;
-&lt;p&gt;Latest action: CR-331(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3911"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-275/2026-11-20T16:15:10+00:00</id>
-    <title>RES26-275 (Honolulu): INTRO → PUBLISH</title>
-    <updated>2026-11-20T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3916"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;CONFIRMING THE REAPPOINTMENT OF BUTCH GALDEIRA TO SERVE ON THE FIRE COMMISSION OF THE CITY AND COUNTY OF HONOLULU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → PUBLISH&lt;/p&gt;
-&lt;p&gt;Latest action: Public hearing notice of intent published in the Honolulu Star-Advertiser.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3916"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill053-26/2026-11-20T16:15:10+00:00</id>
-    <title>BILL053(26) (Honolulu): CCL/PH → PUBLISH</title>
-    <updated>2026-11-20T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3798"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO SHOPPING CARTS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Generally prohibits possession and use of shopping carts on Oʻahu unless the shopping cart is identified by the legal owner and used on a premises under the legal control of the owner. Establishes penalties. Defines shopping cart to include metal or plastic handcarts on three or more wheels, and to exclude handcarts made out of other
-materials, without sides (flatbeds), or with a carrying capacity of less than 1 .41 cubic feet or 40 liters (baskets with wheels).&lt;/p&gt;
-&lt;p&gt;Status: CCL/PH → PUBLISH&lt;/p&gt;
-&lt;p&gt;Latest action: Second reading notice published in the Honolulu Star-Advertiser.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3798"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill055-26/2026-11-20T16:15:10+00:00</id>
-    <title>BILL055(26) (Honolulu): CCL/PH → ZON</title>
-    <updated>2026-11-20T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3813"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;TO REZONE LAND SITUATED AT WAIKĪKĪ, HONOLULU, OʻAHU, HAWAIʻI.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: CCL/PH → ZON&lt;/p&gt;
-&lt;p&gt;Latest action: CR-326(26)
-Reported out for passage on third reading.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3813"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill058-26/2026-11-20T16:15:09+00:00</id>
-    <title>BILL058(26) (Honolulu): ITT → PUBLISH</title>
-    <updated>2026-11-20T16:15:09+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3839"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO SHARED MICROMOBILITY VEHICLES.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Allows the City to remove SMVs from City property and roadways in the Waikiki Special District without prior notice to SMV operators.&lt;/p&gt;
-&lt;p&gt;Status: ITT → PUBLISH&lt;/p&gt;
-&lt;p&gt;Latest action: Second reading notice published in the Honolulu Star-Advertiser.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3839"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill057-26/2026-11-20T16:15:09+00:00</id>
-    <title>BILL057(26) (Honolulu): CCL/PH → PUBLISH</title>
-    <updated>2026-11-20T16:15:09+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3838"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO OUTDOOR PLAYCOURTS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Requires the Director of Parks and Recreation to make available online information relating to the resurfacing of outdoor playcourts. Establishes a reporting requirement.&lt;/p&gt;
-&lt;p&gt;Status: CCL/PH → PUBLISH&lt;/p&gt;
-&lt;p&gt;Latest action: Second reading notice published in the Honolulu Star-Advertiser.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3838"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill061-26/2026-11-20T16:15:08+00:00</id>
-    <title>BILL061(26) (Honolulu): BUD → PUBLISH</title>
-    <updated>2026-11-20T16:15:08+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3888"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO REAL PROPERTY TAXATION.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Repeals the 15-year limitation on the availability of the RPT exemption for qualifying affordable rental dwelling units or housing units. Allows the RPT exemption to instead continue for as long as the affordable housing rental project is subject to an affordable housing agreement or a declaration of restrictive covenants. Makes conforming amendments.&lt;/p&gt;
-&lt;p&gt;Status: BUD → PUBLISH&lt;/p&gt;
-&lt;p&gt;Latest action: Public hearing notice published in the Honolulu Star-Advertiser.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3888"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-243/2026-11-18T16:15:12+00:00</id>
-    <title>RES26-243 (Honolulu): INTRO → HHP</title>
-    <updated>2026-11-18T16:15:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-243/2026-12-04T16:15:15+00:00</id>
+    <title>RES26-243 (Honolulu): HHP → CCL</title>
+    <updated>2026-12-04T16:15:15+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3880"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT OF THREE (3) HIGH-BACK TRADITIONAL BENCHES AND THREE (3) BRONZE PLAQUES WITH INSCRIPTIONS TO READ, “DONATED ON BEHALF OF FOXX WONG AND FRIENDS OF THE WANGWANG FAMILY,” “DONATED BY THE SUPPORTERS OF THE WANGWANG FAMILY,” AND “DONATED BY THE FAMILY OF JIANG MIMI,” VALUED AT $3,841.53, TO THE CITY FROM FOXX WONG TO BE PLACED AT ‘ĀINA MOANA PARK WITHIN ALA MOANA REGIONAL PARK.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → HHP&lt;/p&gt;
-&lt;p&gt;Latest action: CR-309(26)
-Reported out for adoption.&lt;/p&gt;
+&lt;p&gt;Status: HHP → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3880"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-241/2026-11-18T16:15:12+00:00</id>
-    <title>RES26-241 (Honolulu): CCL/PH → BUD</title>
-    <updated>2026-11-18T16:15:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-239/2026-12-04T16:15:14+00:00</id>
+    <title>RES26-239 (Honolulu): PSE → CCL</title>
+    <updated>2026-12-04T16:15:14+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3879"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;AUTHORIZING THE CHIEF OF POLICE OF THE HONOLULU POLICE DEPARTMENT TO APPLY FOR AND TO ENTER INTO AN AGREEMENT WITH THE BUREAU OF JUSTICE ASSISTANCE, U.S. DEPARTMENT OF JUSTICE, FOR FUNDS FROM THE EDWARD BYRNE MEMORIAL JUSTICE ASSISTANCE GRANT PROGRAM FY2026 LOCAL SOLICITATION.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: PSE → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3879"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-242/2026-12-04T16:15:14+00:00</id>
+    <title>RES26-242 (Honolulu): PSE → CCL</title>
+    <updated>2026-12-04T16:15:14+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3878"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;CONFIRMING THE APPOINTMENT OF BRANDY MCDOUGALL TO SERVE ON THE COMMISSION ON CULTURE AND THE ARTS OF THE CITY AND COUNTY OF HONOLULU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: PSE → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3878"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-241/2026-12-04T16:15:14+00:00</id>
+    <title>RES26-241 (Honolulu): BUD → CCL</title>
+    <updated>2026-12-04T16:15:14+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3877"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;CONFIRMING THE APPOINTMENT OF JAMIE YOUNG TO SERVE ON THE GRANTS IN AID ADVISORY COMMISSION OF THE CITY AND COUNTY OF HONOLULU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: CCL/PH → BUD&lt;/p&gt;
-&lt;p&gt;Latest action: CR-305(26)
-Reported out for adoption.&lt;/p&gt;
+&lt;p&gt;Status: BUD → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3877"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-244/2026-11-18T16:15:12+00:00</id>
-    <title>RES26-244 (Honolulu): INTRO → BUD</title>
-    <updated>2026-11-18T16:15:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-240/2026-12-04T16:15:14+00:00</id>
+    <title>RES26-240 (Honolulu): PSE → CCL</title>
+    <updated>2026-12-04T16:15:14+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3876"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;CONFIRMING THE APPOINTMENT OF KEOLA RAPOZO TO SERVE ON THE COMMISSION ON CULTURE AND THE ARTS OF THE CITY AND COUNTY OF HONOLULU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: PSE → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3876"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-244/2026-12-04T16:15:14+00:00</id>
+    <title>RES26-244 (Honolulu): BUD → CCL</title>
+    <updated>2026-12-04T16:15:14+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3881"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO THE TRANSFER OF FUNDS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → BUD&lt;/p&gt;
-&lt;p&gt;Latest action: CR-306(26)
-Reported out for adoption.&lt;/p&gt;
+&lt;p&gt;Status: BUD → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3881"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-245/2026-11-18T16:15:12+00:00</id>
-    <title>RES26-245 (Honolulu): INTRO → BUD</title>
-    <updated>2026-11-18T16:15:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-246/2026-12-04T16:15:14+00:00</id>
+    <title>RES26-246 (Honolulu): ZON → CCL</title>
+    <updated>2026-12-04T16:15:14+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3883"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;PROPOSING AN AMENDMENT TO CHAPTER 21, REVISED ORDINANCES OF HONOLULU 2021 (THE LAND USE ORDINANCE), RELATING TO LARGE DWELLING UNITS.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ZON → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3883"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-245/2026-12-04T16:15:14+00:00</id>
+    <title>RES26-245 (Honolulu): BUD → CCL</title>
+    <updated>2026-12-04T16:15:14+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3882"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO THE TRANSFER OF FUNDS.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Request to transfer FY2027 funds to cover projected salary deficits due to the Cumulative result of several factors affecting personnel costs, including contractual salary obligations, overtime required to maintain minimum staffing levels during persistent vacancies, increased recruit hiring, and other personnel-related operational requirements and initiatives that are unbudgeted.&lt;/p&gt;
-&lt;p&gt;Status: INTRO → BUD&lt;/p&gt;
-&lt;p&gt;Latest action: CR-307(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
+&lt;p&gt;Status: BUD → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3882"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-248/2026-11-18T16:15:12+00:00</id>
-    <title>RES26-248 (Honolulu): INTRO → ITT</title>
-    <updated>2026-11-18T16:15:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-249/2026-12-04T16:15:14+00:00</id>
+    <title>RES26-249 (Honolulu): PSE → CCL</title>
+    <updated>2026-12-04T16:15:14+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3886"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT TO THE CITY FOR THE INSTALLATION OF A NEW WATER FILTRATION SYSTEM AND THE REMOVAL OF THE OLD SYSTEM, VALUED AT $195,845.66 FROM THE HONOLULU ZOOLOGICAL SOCIETY FOR THE ELEPHANT HABITAT POOLS AT THE HONOLULU ZOO.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: PSE → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3886"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-248/2026-12-04T16:15:13+00:00</id>
+    <title>RES26-248 (Honolulu): ITT → —</title>
+    <updated>2026-12-04T16:15:13+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3885"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT OF TRAVEL AND RELATED EXPENSES, VALUED AT $1,307.38, TO THE CITY FROM THE FEDERAL HIGHWAY ADMINISTRATION (FHWA) HAWAIʻI DIVISION FOR A REPRESENTATIVE OF THE DEPARTMENT OF TRANSPORATION SERVICES TO ATTEND THE FHWA EVERY DAY COUNTS ROUND 8 PEER EXCHANGE IN SALT LAKE CITY, UTAH, FROM OCTOBER 20-22, 2026.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → ITT&lt;/p&gt;
-&lt;p&gt;Latest action: CR-315(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
+&lt;p&gt;Status: ITT → —&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3885"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-251/2026-11-18T16:15:12+00:00</id>
-    <title>RES26-251 (Honolulu): INTRO → HHP</title>
-    <updated>2026-11-18T16:15:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-251/2026-12-04T16:15:13+00:00</id>
+    <title>RES26-251 (Honolulu): HHP → CCL</title>
+    <updated>2026-12-04T16:15:13+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3889"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;DIRECTING THE CITY AUDITOR TO CONDUCT A PERFORMANCE AUDIT OF THE HOMELESS OUTREACH AND NAVIGATION FOR UNSHELTERED PERSONS PROGRAM.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → HHP&lt;/p&gt;
-&lt;p&gt;Latest action: CR-310(26)
-Reported out for adoption.&lt;/p&gt;
+&lt;p&gt;Status: HHP → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3889"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-253/2026-11-18T16:15:11+00:00</id>
-    <title>RES26-253 (Honolulu): INTRO → ITT</title>
-    <updated>2026-11-18T16:15:11+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-253/2026-12-04T16:15:13+00:00</id>
+    <title>RES26-253 (Honolulu): ITT → CCL</title>
+    <updated>2026-12-04T16:15:13+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3891"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT OF TRAVEL AND RELATED EXPENSES, VALUED AT $1,819.65, TO THE CITY FROM THE FEDERAL HIGHWAY ADMINISTRATION (FHWA) HAWAIʻI DIVISION FOR THE DIRECTOR FOR RAPID TRANSIT OF THE DEPARTMENT OF TRANSPORATION SERVICES TO ATTEND THE UNITED STATES DEPARTMENT OF TRANSPORTATION'S (USDOT) RURAL ROAD SAFETY PEER EXCHANGE IN KANSAS CITY, MISSOURI, FROM JULY 27-30, 2026.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → ITT&lt;/p&gt;
-&lt;p&gt;Latest action: CR-316(26)
-Reported out for adoption as amended in CD1 form.&lt;/p&gt;
+    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT OF TRAVEL AND RELATED EXPENSES, VALUED AT $1,819.65, TO THE CITY FROM THE FEDERAL HIGHWAY ADMINISTRATION HAWAIʻI DIVISION FOR THE DIRECTOR FOR RAPID TRANSIT OF THE DEPARTMENT OF TRANSPORTATION SERVICES TO ATTEND THE UNITED STATES DEPARTMENT OF TRANSPORTATION'S RURAL ROAD SAFETY PEER EXCHANGE IN KANSAS CITY, MISSOURI, FROM JULY 27-30, 2026.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ITT → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3891"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-255/2026-11-18T16:15:11+00:00</id>
-    <title>RES26-255 (Honolulu): INTRO → HHP</title>
-    <updated>2026-11-18T16:15:11+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-255/2026-12-04T16:15:13+00:00</id>
+    <title>RES26-255 (Honolulu): HHP → CCL</title>
+    <updated>2026-12-04T16:15:13+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3895"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT TO THE CITY OF ONE HIGH-BACK TRADITIONAL BENCH, PREPARATIONS OF THE GROUNDS AND ONE BRONZE PLAQUE WITH AN INSCRIPTION TO READ “DONATED BY THE ‘OHANA OF CHUCK COHEN,” VALUED AT $2,718.74, FROM SKY COHEN TO BE PLACED AT SANDY BEACH PARK.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → HHP&lt;/p&gt;
-&lt;p&gt;Latest action: CR-311(26)
-Reported out for adoption.&lt;/p&gt;
+&lt;p&gt;Status: HHP → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3895"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-256/2026-11-18T16:15:11+00:00</id>
-    <title>RES26-256 (Honolulu): INTRO → HHP</title>
-    <updated>2026-11-18T16:15:11+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-257/2026-12-04T16:15:13+00:00</id>
+    <title>RES26-257 (Honolulu): PSE → CCL</title>
+    <updated>2026-12-04T16:15:13+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3894"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT FROM THE HONOLULU ZOOLOGICAL SOCIETY TO THE CITY, VALUED AT $2,800, FOR THE REGISTRATION, ACCOMMODATION, AND AIRFARE EXPENSES FOR DR. JILL YOSHICEDO, A HONOLULU ZOO VETERINARIAN, TO ATTEND THE ZOO HOOFSTOCK TRIM PROGRAM VET COURSE IN COLUMBUS, OHIO, FROM OCTOBER 17- 23, 2026.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: PSE → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3894"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-254/2026-12-04T16:15:13+00:00</id>
+    <title>RES26-254 (Honolulu): PSE → CCL</title>
+    <updated>2026-12-04T16:15:13+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3893"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT FROM THE HONOLULU ZOOLOGICAL SOCIETY TO THE CITY, VALUED AT $2,677, FOR THE REGISTRATION, ACCOMMODATION, AND AIRFARE EXPENSES FOR BRIAN JUOZATIS, A HONOLULU ZOO VETERINARY TECHNICIAN, TO ATTEND THE ASSOCIATION OF ZOO VETERINARY TECHNICIANS CONFERENCE FOR CONTINUING EDUCATION AND PROFESSIONAL DEVELOPMENT IN NASHVILLE, TENNESSEE, FROM SEPTEMBER 25-30, 2026.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: PSE → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3893"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-256/2026-12-04T16:15:13+00:00</id>
+    <title>RES26-256 (Honolulu): HHP → CCL</title>
+    <updated>2026-12-04T16:15:13+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3892"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT TO THE CITY OF ONE HIGH-BACK TRADITIONAL BENCH, PREPARATIONS OF THE GROUNDS, AND A BRONZE PLAQUE WITH AN INSCRIPTION TO READ "DONATED BY THE FAMILY OF DAVID JAMES TILLINGHAST-LEWMAN," VALUED AT $2,718.74, FROM BETH TILLINGHAST TO BE PLACED AT KAPIʻOLANI REGIONAL PARK.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → HHP&lt;/p&gt;
-&lt;p&gt;Latest action: CR-312(26)
-Reported out for adoption.&lt;/p&gt;
+    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT TO THE CITY OF ONE HIGH-BACK TRADITIONAL BENCH, PREPARATIONS OF THE GROUNDS, AND A BRONZE PLAQUE WITH AN INSCRIPTION TO READ, "DONATED BY THE FAMILY OF DAVID JAMES TILLINGHAST-LEWMAN," VALUED AT $2,718.74, FROM BETH TILLINGHAST TO BE PLACED AT KAPIʻOLANI REGIONAL PARK.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: HHP → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3892"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-260/2026-11-18T16:15:11+00:00</id>
-    <title>RES26-260 (Honolulu): INTRO → EM</title>
-    <updated>2026-11-18T16:15:11+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-260/2026-12-04T16:15:13+00:00</id>
+    <title>RES26-260 (Honolulu): EM → CCL</title>
+    <updated>2026-12-04T16:15:13+00:00</updated>
     <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3898"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;ESTABLISHING A LANDFILL COMMUNITY BENEFITS ADVISORY COMMITTEE TO ASSIST THE COUNCIL IN THE DEVELOPMENT AND MAINTENANCE OF A FAIR, TRANSPARENT, AND PREDICTABLE FRAMEWORK FOR DETERMINING APPROPRIATE COMMUNITY BENEFITS PACKAGES FOR COMMUNITIES THAT HOST EXISTING OR NEW CITY AND COUNTY OF HONOLULU SOLID WASTE LANDFILLS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → EM&lt;/p&gt;
-&lt;p&gt;Latest action: CR-325(26)
-Reported out for adoption.&lt;/p&gt;
+&lt;p&gt;Status: EM → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3898"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-259/2026-12-04T16:15:12+00:00</id>
+    <title>RES26-259 (Honolulu): EES → CCL</title>
+    <updated>2026-12-04T16:15:12+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3897"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ADOPTING THE FIRST-EVER O'AHU FOOD SYSTEMS ACTION PLAN AS A GUIDING POLICY DOCUMENT FOR THE CITY AND COUNTY OF HONOLULU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: EES → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3897"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-258/2026-12-04T16:15:12+00:00</id>
+    <title>RES26-258 (Honolulu): HHP → CCL</title>
+    <updated>2026-12-04T16:15:12+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3896"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT OF SWIMMING POOL LANE LINES, STORAGE REELS, AND A BRONZE PLAQUE, VALUED AT $27,278.20, TO THE CITY FROM MĀNOA AQUATICS FOR THE HARRY S. MAMIZUKA SWIMMING COMPLEX AT MĀNOA DISTRICT PARK.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: HHP → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3896"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-268/2026-12-04T16:15:12+00:00</id>
+    <title>RES26-268 (Honolulu): ZON → CCL</title>
+    <updated>2026-12-04T16:15:12+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3909"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO THE 2027 HAWAIʻI STATE ASSOCIATION OF COUNTIES' LEGISLATIVE PACKAGE.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ZON → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3909"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-266/2026-12-04T16:15:12+00:00</id>
+    <title>RES26-266 (Honolulu): PSE → CCL</title>
+    <updated>2026-12-04T16:15:12+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3908"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT OF THANKSGIVING DAY MEALS VALUED AT $21,000 TO THE CITY FROM THE HONOLULU FIREFIGHTERS FOUNDATION (HFF) FOR ON-DUTY HONOLULU FIRE DEPARTMENT (HFD) PERSONNEL.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: PSE → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3908"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-267/2026-12-04T16:15:12+00:00</id>
+    <title>RES26-267 (Honolulu): PSE → CCL</title>
+    <updated>2026-12-04T16:15:12+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3907"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT FROM THE HONOLULU ZOOLOGICAL SOCIETY TO THE CITY, VALUED AT $27,600, FOR MCCLURE INTERNATIONAL CONSULTING LLC TO PROVIDE PROFESSIONAL ANIMAL MANAGEMENT AND HUSBANDRY CONSULTING SERVICES TO THE HONOLULU ZOO, WITH SPECIALIZED EXPERTISE IN ELEPHANT CARE AND WELFARE.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: PSE → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3907"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-265/2026-12-04T16:15:12+00:00</id>
+    <title>RES26-265 (Honolulu): ITT → CCL</title>
+    <updated>2026-12-04T16:15:12+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3906"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;URGING THE CITY ADMINISTRATION TO EXPEDITE THE COMPLETION OF THE KALAELOA INTERIM RACETRACK.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ITT → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3906"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-264/2026-12-04T16:15:12+00:00</id>
+    <title>RES26-264 (Honolulu): ILA → CCL</title>
+    <updated>2026-12-04T16:15:12+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3905"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ENCOURAGING THE UNIVERSITY OF HAWAIʻI, THE STATE OF HAWAIʻI, AND THE HAWAIʻI STATE LEGISLATURE TO RE-ENVISION AND REVITALIZE THE WAIKĪKĪ AQUARIUM.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ILA → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3905"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-262/2026-12-04T16:15:12+00:00</id>
+    <title>RES26-262 (Honolulu): ILA → CCL</title>
+    <updated>2026-12-04T16:15:12+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3903"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ENDORSING THE DESIGNATION OF WAIKĪKĪ AS A WORLD SURFING RESERVE.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ILA → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3903"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-261/2026-12-04T16:15:11+00:00</id>
+    <title>RES26-261 (Honolulu): ITT → CCL</title>
+    <updated>2026-12-04T16:15:11+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3902"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;URGING THE HAWAIIAN ELECTRIC COMPANY, INC., IN COORDINATION WITH THE HAWAIʻI PUBLIC UTILITIES COMMISSION AND THE DEPARTMENT OF EMERGENCY MANAGEMENT, TO DEVELOP A PROGRAM TO DISTRIBUTE PORTABLE GENERATORS AND PORTABLE BATTERY POWER STATIONS TO ELIGIBLE RESIDENTS BEFORE A STORM WHEN PROLONGED POWER OUTAGES ARE ANTICIPATED.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ITT → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3902"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-269/2026-12-04T16:15:11+00:00</id>
+    <title>RES26-269 (Honolulu): INTRO → CCL</title>
+    <updated>2026-12-04T16:15:11+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3910"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT OF ONE (1) COOK PINE TREE VALUED AT $3,000.00 FROM LAURETTE WILKIE FOR THE 2026 HONOLULU CITY LIGHTS EVENT AT HONOLULU HALE.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: INTRO → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3910"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-273/2026-12-04T16:15:11+00:00</id>
+    <title>RES26-273 (Honolulu): ZON → CCL</title>
+    <updated>2026-12-04T16:15:11+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3914"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDING RESOLUTION 16-11, CD1, AS AMENDED BY RESOLUTION 17-320, AS FURTHER AMENDED BY RESOLUTION 24-273, CD1, TO EXTEND THE DEADLINE TO COMMENCE CONSTRUCTION OF THE HALE MOENA AFFORDABLE RENTAL HOUSING PROJECT IN KAPOLEI, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ZON → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3914"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-272/2026-12-04T16:15:11+00:00</id>
+    <title>RES26-272 (Honolulu): ZON → CCL</title>
+    <updated>2026-12-04T16:15:11+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3913"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDING RESOLUTION 22-291, CD1, FD1, TO EXTEND THE DEADLINE TO COMMENCE CONSTRUCTION OF THE KEAWALAU AFFORDABLE RENTAL HOUSING PROJECT IN WAIPAHU, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ZON → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3913"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-271/2026-12-04T16:15:11+00:00</id>
+    <title>RES26-271 (Honolulu): ZON → CCL</title>
+    <updated>2026-12-04T16:15:11+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3912"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDING RESOLUTION 22-260, CD1, AS AMENDED BY RESOLUTION 24-236, CD1, TO EXTEND THE DEADLINE TO OBTAIN SUBDIVISION APPROVAL FOR THE NANAIKEOLA SELF-HELP HOUSING PROJECT IN WAIʻANAE, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ZON → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3912"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-270/2026-12-04T16:15:11+00:00</id>
+    <title>RES26-270 (Honolulu): ZON → CCL</title>
+    <updated>2026-12-04T16:15:11+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3911"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;AUTHORIZING EXEMPTIONS FROM CERTAIN REQUIREMENTS RELATING TO THE KŪMELEWAI HALE AFFORDABLE RENTAL HOUSING PROJECT IN MILILANI, O’AHU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ZON → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution as amended were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3911"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-276/2026-12-04T16:15:11+00:00</id>
+    <title>RES26-276 (Honolulu): ILA → CCL</title>
+    <updated>2026-12-04T16:15:11+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3917"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;TO REQUEST ADDITIONAL FUNDS FOR CONTRACT NO. SC-COR-2600011 FOR THE SERVICES OF KOBAYASHI SUGITA &amp;amp; GODA LLP AS SPECIAL COUNSEL TO REPRESENT DEFENDANT DARRYL KON IN THE LEGAL ACTION ENTITLED JOSHUA SPRIESTERSBACH V. CITY AND COUNTY OF HONOLULU, ET AL.; CASE NO. CV-21-00456 LEK-RT (U.S.D.C.).&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ILA → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3917"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-275/2026-12-04T16:15:11+00:00</id>
+    <title>RES26-275 (Honolulu): PUBLISH → CCL/PH</title>
+    <updated>2026-12-04T16:15:11+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3916"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;CONFIRMING THE REAPPOINTMENT OF BUTCH GALDEIRA TO SERVE ON THE FIRE COMMISSION OF THE CITY AND COUNTY OF HONOLULU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: PUBLISH → CCL/PH&lt;/p&gt;
+&lt;p&gt;Latest action: Public hearing closed and referred to Committee.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3916"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-277/2026-12-04T16:15:10+00:00</id>
+    <title>RES26-277 (Honolulu): INTRO → CCL</title>
+    <updated>2026-12-04T16:15:10+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3919"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;URGING THE STATE OF HAWAIʻI DEPARTMENT OF HEALTH TO CONTINUE TO INVESTIGATE THE PUBLIC HEALTH AND ENVIRONMENTAL IMPACTS OF THE SEPTEMBER 2026 WAIAWA, PEARL CITY, JUNKYARD FIRE AND COORDINATE WITH THE STATE OF HAWAIʻI DEPARTMENT OF THE ATTORNEY GENERAL TO ENFORCE APPLICABLE LAWS.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: INTRO → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3919"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-283/2026-12-04T16:15:10+00:00</id>
+    <title>RES26-283 (Honolulu): INTRO → CCL</title>
+    <updated>2026-12-04T16:15:10+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3926"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO THE TRANSFER OF FUNDS.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: INTRO → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3926"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-282/2026-12-04T16:15:10+00:00</id>
+    <title>RES26-282 (Honolulu): INTRO → CCL</title>
+    <updated>2026-12-04T16:15:10+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3925"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;NAMING LIFEGUARD STAND 2A AT WAIKĪKĪ BEACH IN HONOR OF RALPH "BUSTER" WALLWORK.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: INTRO → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3925"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-281/2026-12-04T16:15:10+00:00</id>
+    <title>RES26-281 (Honolulu): INTRO → CCL</title>
+    <updated>2026-12-04T16:15:10+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3924"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;INITIATING AN AMENDMENT TO THE REVISED CHARTER OF THE CITY AND COUNTY OF HONOLULU 1973 (AMENDED 2017 EDITION), AS AMENDED, RELATING TO THE CHARTER COMMISSION.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: INTRO → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Passed first reading.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3924"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-280/2026-12-04T16:15:10+00:00</id>
+    <title>RES26-280 (Honolulu): INTRO → CCL</title>
+    <updated>2026-12-04T16:15:10+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3923"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ACCEPTING A GIFT OF TRAVEL, LODGING, MEALS, AND RELATED EXPENSES VALUED AT $1,987.79 TO THE CITY FROM ABUNDANCE NETWORK EDUCATION FOR COUNCILMEMBER TYLER DOS SANTOS-TAM TO PARTICIPATE IN THE ABUNDANT ELECTED FELLOWSHIP PROGRAM’S IN-PERSON TRAINING IN WASHINGTON, D.C.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: INTRO → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Adopted.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3923"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-285/2026-12-04T16:15:10+00:00</id>
+    <title>New: RES26-285 (Honolulu) — INTRO</title>
+    <updated>2026-12-04T16:15:10+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3929"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;REQUESTING THE DEPARTMENT OF HUMAN RESOURCES TO PROVIDE AN UPDATE ON ITS PROGRESS IN IMPROVING THE CITY AND COUNTY OF HONOLULU’S HIRING PROCESSES AND REDUCING VACANCIES IN THE CITY’S WORKFORCE.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3929"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-286/2026-12-04T16:15:10+00:00</id>
+    <title>New: RES26-286 (Honolulu) — INTRO</title>
+    <updated>2026-12-04T16:15:10+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3928"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;PROPOSING AN AMENDMENT TO CHAPTER 21, REVISED ORDINANCES OF HONOLULU 2021 (THE LAND USE ORDINANCE), RELATING TO NONCONFORMITIES.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3928"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill055-26/2026-12-04T16:15:09+00:00</id>
+    <title>BILL055(26) (Honolulu): ZON → CCL</title>
+    <updated>2026-12-04T16:15:09+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3813"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;TO REZONE LAND SITUATED AT WAIKĪKĪ, HONOLULU, OʻAHU, HAWAIʻI.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: ZON → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report adopted and Bill passed third reading.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3813"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill058-26/2026-12-04T16:15:09+00:00</id>
+    <title>BILL058(26) (Honolulu): PUBLISH → CCL</title>
+    <updated>2026-12-04T16:15:09+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3839"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO SHARED MICROMOBILITY VEHICLES.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Allows the City to remove SMVs from City property and roadways in the Waikiki Special District without prior notice to SMV operators.&lt;/p&gt;
+&lt;p&gt;Status: PUBLISH → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report adopted and Bill passed third reading.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3839"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill061-26/2026-12-04T16:15:09+00:00</id>
+    <title>BILL061(26) (Honolulu): PUBLISH → CCL/PH</title>
+    <updated>2026-12-04T16:15:09+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3888"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO REAL PROPERTY TAXATION.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Repeals the 15-year limitation on the availability of the RPT exemption for qualifying affordable rental dwelling units or housing units. Allows the RPT exemption to instead continue for as long as the affordable housing rental project is subject to an affordable housing agreement or a declaration of restrictive covenants. Makes conforming amendments.&lt;/p&gt;
+&lt;p&gt;Status: PUBLISH → CCL/PH&lt;/p&gt;
+&lt;p&gt;Latest action: Committee report adopted.  Bill passed second reading as amended, public hearing closed and referred to committee.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3888"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill063-26/2026-12-04T16:15:09+00:00</id>
+    <title>BILL063(26) (Honolulu): INTRO → CCL</title>
+    <updated>2026-12-04T16:15:09+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3900"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO REAL PROPERTY TAXATION.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Establishes an RPT exemption for certain residential real properties impacted by a landfill. Applies to tax years beginning July 1, 2028 and thereafter.&lt;/p&gt;
+&lt;p&gt;Status: INTRO → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Passed first reading.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3900"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill062-26/2026-12-04T16:15:09+00:00</id>
+    <title>BILL062(26) (Honolulu): INTRO → CCL</title>
+    <updated>2026-12-04T16:15:09+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3899"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO FUNDS.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Creates a new Landfill Mitigation Fund to receive and expend moneys to mitigate negative impacts on a community in which a landfill is located. Takes effect on July 1, 2027.&lt;/p&gt;
+&lt;p&gt;Status: INTRO → CCL&lt;/p&gt;
+&lt;p&gt;Latest action: Passed first reading.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3899"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
