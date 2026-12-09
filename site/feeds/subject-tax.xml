@@ -2,9 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:hawaii-appleseed.github.io,2026:feeds/subject-tax.xml</id>
   <title>Bill Tracker — Tax bills</title>
-  <updated>2026-12-04T16:15:15+00:00</updated>
+  <updated>2026-12-09T16:15:09+00:00</updated>
   <link rel="self" href="https://hawaii-appleseed.github.io/Tracker/feeds/subject-tax.xml"/>
   <link rel="alternate" href="https://hawaii-appleseed.github.io/Tracker/"/>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill061-26/2026-12-09T16:15:09+00:00</id>
+    <title>BILL061(26) (Honolulu): CCL/PH → PUBLISH</title>
+    <updated>2026-12-09T16:15:09+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3888"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO REAL PROPERTY TAXATION.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Repeals the 15-year limitation on the availability of the RPT exemption for qualifying affordable rental dwelling units or housing units. Allows the RPT exemption to instead continue for as long as the affordable housing rental project is subject to an affordable housing agreement or a declaration of restrictive covenants. Makes conforming amendments.&lt;/p&gt;
+&lt;p&gt;Status: CCL/PH → PUBLISH&lt;/p&gt;
+&lt;p&gt;Latest action: Second reading notice published in the Honolulu Star-Advertiser.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3888"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-237/2026-12-04T16:15:15+00:00</id>
     <title>RES26-237 (Honolulu): ZON → CCL</title>
@@ -516,17 +527,5 @@ Reported out for passage on third reading.&lt;/p&gt;
 &lt;p&gt;Status: ITT → CCL&lt;/p&gt;
 &lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3843"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill043-26/2026-10-09T16:15:10+00:00</id>
-    <title>BILL043(26) (Honolulu): ZON → MAYOR</title>
-    <updated>2026-10-09T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3761"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;TO REZONE LAND SITUATED AT PAʻALAʻA KAI, WAIALUA, OʻAHU, HAWAIʻI.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Rezones land situated at 66-9A Waialua Beach Road, Waialua, identified as Tax Map Key 6-6-018:024 (portion) from the County District to the R-5 Residential District.&lt;/p&gt;
-&lt;p&gt;Status: ZON → MAYOR&lt;/p&gt;
-&lt;p&gt;Latest action: Deadline for Mayor to return Bill is 10/23/26.
-Transmitted to Mayor for his approval or otherwise.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3761"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

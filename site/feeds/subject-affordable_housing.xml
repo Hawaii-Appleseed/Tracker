@@ -2,9 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:hawaii-appleseed.github.io,2026:feeds/subject-affordable_housing.xml</id>
   <title>Bill Tracker — Affordable Housing bills</title>
-  <updated>2026-12-07T16:15:10+00:00</updated>
+  <updated>2026-12-09T16:16:12+00:00</updated>
   <link rel="self" href="https://hawaii-appleseed.github.io/Tracker/feeds/subject-affordable_housing.xml"/>
   <link rel="alternate" href="https://hawaii-appleseed.github.io/Tracker/"/>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-170-2024-2026/2026-12-09T16:16:12+00:00</id>
+    <title>Bill 170 (2024-2026) (Hawaiʻi County): Passed First Reading → —</title>
+    <updated>2026-12-09T16:16:12+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139576&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDS CHAPTER 25, ARTICLE 1, OF THE HAWAIʻI COUNTY CODE 1983 (2016 EDITION, AS AMENDED), RELATING TO ZONING&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Distinguishes data centers from data processing facilities for zoning and land use purposes; defines “data center.”&lt;/p&gt;
+&lt;p&gt;Status: Passed First Reading → —&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Amended to Draft 3 - 12/7/2026&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139576&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill061-26/2026-12-09T16:15:09+00:00</id>
+    <title>BILL061(26) (Honolulu): CCL/PH → PUBLISH</title>
+    <updated>2026-12-09T16:15:09+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3888"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO REAL PROPERTY TAXATION.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Repeals the 15-year limitation on the availability of the RPT exemption for qualifying affordable rental dwelling units or housing units. Allows the RPT exemption to instead continue for as long as the affordable housing rental project is subject to an affordable housing agreement or a declaration of restrictive covenants. Makes conforming amendments.&lt;/p&gt;
+&lt;p&gt;Status: CCL/PH → PUBLISH&lt;/p&gt;
+&lt;p&gt;Latest action: Second reading notice published in the Honolulu Star-Advertiser.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3888"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill055-26/2026-12-07T16:15:10+00:00</id>
     <title>BILL055(26) (Honolulu): CCL → MAYOR</title>
@@ -499,23 +521,5 @@ Reported out for passage on second reading and scheduling of a public hearing as
     <content type="html">&lt;p&gt;&lt;strong&gt;AMENDING RESOLUTION 16-11, CD1, AS AMENDED BY RESOLUTION 17-320, AS FURTHER AMENDED BY RESOLUTION 24-273, CD1, TO EXTEND THE DEADLINE TO COMMENCE CONSTRUCTION OF THE HALE MOENA AFFORDABLE RENTAL HOUSING PROJECT IN KAPOLEI, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Latest action: Introduced.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3914"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-272/2026-11-13T16:15:09+00:00</id>
-    <title>New: RES26-272 (Honolulu) — INTRO</title>
-    <updated>2026-11-13T16:15:09+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3913"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDING RESOLUTION 22-291, CD1, FD1, TO EXTEND THE DEADLINE TO COMMENCE CONSTRUCTION OF THE KEAWALAU AFFORDABLE RENTAL HOUSING PROJECT IN WAIPAHU, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3913"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-271/2026-11-13T16:15:08+00:00</id>
-    <title>New: RES26-271 (Honolulu) — INTRO</title>
-    <updated>2026-11-13T16:15:08+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3912"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDING RESOLUTION 22-260, CD1, AS AMENDED BY RESOLUTION 24-236, CD1, TO EXTEND THE DEADLINE TO OBTAIN SUBDIVISION APPROVAL FOR THE NANAIKEOLA SELF-HELP HOUSING PROJECT IN WAIʻANAE, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3912"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
