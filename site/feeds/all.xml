@@ -2,521 +2,530 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:hawaii-appleseed.github.io,2026:feeds/all.xml</id>
   <title>Hawaiʻi County Bill Tracker — all updates</title>
-  <updated>2026-12-09T16:19:28+00:00</updated>
+  <updated>2026-12-11T16:17:34+00:00</updated>
   <link rel="self" href="https://hawaii-appleseed.github.io/Tracker/feeds/all.xml"/>
   <link rel="alternate" href="https://hawaii-appleseed.github.io/Tracker/"/>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-16-2026-2028/2026-12-09T16:19:28+00:00</id>
-    <title>Resolution 16 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 16-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:28+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2027-08/2026-12-11T16:17:34+00:00</id>
+    <title>New: Resolution 2027-08 (Kauaʻi) — On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION NOMINATING ARRYL KANESHIRO TO THE NATIONAL ASSOCIATION OF COUNTIES BOARD OF DIRECTORS AND NOMINATING ADDISON BULOSAN TO THE WESTERN INTERSTATE REGION BOARD OF DIRECTORS&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2027-06/2026-12-11T16:17:34+00:00</id>
+    <title>New: Resolution 2027-06 (Kauaʻi) — On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING COUNCIL REAPPOINTMENT TO THE PUBLIC ACCESS, OPEN SPACE, NATURAL RESOURCES PRESERVATION FUND COMMISSION (Mai Shintani – At-Large)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2027-05/2026-12-11T16:17:34+00:00</id>
+    <title>New: Resolution 2027-05 (Kauaʻi) — On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING COUNCIL REAPPOINTMENT TO THE PUBLIC ACCESS, OPEN SPACE, NATURAL RESOURCES PRESERVATION FUND COMMISSION (William Kinney –Anahola – Ha‘ena)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-34/2026-12-11T16:17:34+00:00</id>
+    <title>New: Resolution 2026-34 (Kauaʻi) — On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE CIVIL SERVICE COMMISSION (Jeffrey Iida) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3018/2026-12-11T16:17:34+00:00</id>
+    <title>New: Bill 3018 (Kauaʻi) — First Reading</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;A BILL FOR AN ORDINANCE TO AMEND ORDINANCE NO. B-2026-917, AS AMENDED, RELATING TO THE OPERATING BUDGET OF THE COUNTY OF KAUA‘I, STATE OF HAWAI‘I, FOR THE FISCAL YEAR JULY 1, 2026 THROUGH JUNE 30, 2027, BY REVISING THE AMOUNTS ESTIMATED IN THE GENERAL FUND (Insurance Premium Increases – $555,000.00)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2027-07/2026-12-11T16:17:34+00:00</id>
+    <title>New: Resolution 2027-07 (Kauaʻi) — On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION ADOPTING A PROTECTED COMMUNITY LOCATIONS POLICY FOR THE COUNTY OF KAUA‘I&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-44/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-44 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE SALARY COMMISSION (Duane Kalani Kaipo Keale) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-43/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-43 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE SALARY COMMISSION (Joshua Uyehara) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-42/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-42 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE SALARY COMMISSION (Stacie Chiba-Miguel) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-41/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-41 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE POLICE COMMISSION (Mary Kay Hertog) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-40/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-40 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE POLICE COMMISSION (Walton Hong) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-39/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-39 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE FIRE COMMISSION (Lorilee Almarza) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-38/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-38 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE FIRE COMMISSION (Jeffrey A. Murray) (Deferred October&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-37/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-37 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE COST CONTROL COMMISSION (Andre Lister) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-36/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-36 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE COST CONTROL COMMISSION (Paul Pancho) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-35/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-35 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE CIVIL SERVICE COMMISSION (Piikea Keyes-Saiki) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-33/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-33 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE CHARTER REVIEW COMMISSION (Marissa Sandblom) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-32/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-32 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE CHARTER REVIEW COMMISSION (Coty Trugillo) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-31/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-31 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE BOARD OF REVIEW (Leah L. Ragsac) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-30/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-30 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL REAPPOINTMENT TO THE BOARD OF ETHICS (Noelle L.C. Lau) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-29/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-29 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL APPOINTMENT TO THE BOARD OF WATER SUPPLY (Julie Anne Simonton) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-28/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-28 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION CONFIRMING MAYORAL APPOINTMENT TO THE PLANNING COMMISSION (Francis P. DeGracia – Labor) (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3017/2026-12-11T16:17:34+00:00</id>
+    <title>Bill 3017 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;For An Ordinance To Amend Ordinance No. B-2026-917, As Amended, Relating To The Operating Budget Of The County Of Kaua‘i, State Of Hawai‘i, For The Fiscal Year July 1, 2026 Through June 30, 2027, By Revising The Amounts Estimated In The General Fund, adding personnel to the Real Property Division to address tasks relating to the County’s home exemption and updating of documents&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3016/2026-12-11T16:17:34+00:00</id>
+    <title>Bill 3016 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;For An Ordinance To Amend Chapter 8, Kaua‘i County Code 1987, As Amended, Relating To Additional Rental Units, reinstating the Additional Rental Unit (ARU) program, which will allow the construction of ARUs throughout the County’s Residential Zoning Districts. (Copies of the Draft Ordinance for Zoning Amendment (ZA-2027-1); Planning Commission’s Agenda dated October 13, 2026; Director’s Report dat&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3015/2026-12-11T16:17:34+00:00</id>
+    <title>Bill 3015 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;For An Ordinance Amending Chapter 8, Kaua‘i County Code 1987, As Amended, Relating to Apiaries And Beekeeping, promoting beekeeping in Kaua‘i County by establishing generally accepted apiary management practices for sound and sustainable beekeeping practices and adding apiaries to the list of allowable uses in various zoning districts. (Copies of the Draft Ordinance for Zoning Amendment (ZA-2026-8&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3014/2026-12-11T16:17:34+00:00</id>
+    <title>Bill 3014 (Kauaʻi): In Committee → Second Reading</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;A BILL FOR AN ORDINANCE TO ESTABLISH A NEW ARTICLE 5, CHAPTER 4, KAUA‘I COUNTY CODE 1987, AS AMENDED, RELATING TO THE COUNTY SEAL (Approved.)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: In Committee → Second Reading&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3013/2026-12-11T16:17:34+00:00</id>
+    <title>Bill 3013 (Kauaʻi): In Committee → Second Reading</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;For An Ordinance Amending Ordinance No. B-2026-917, As Amended, Relating To The Operating Budget Of The County Of Kaua‘i, State Of Hawai‘i, For The Fiscal Year July 1, 2026 Through June 30, 2027, By Revising The Amounts Estimated In The General Fund, to establish and appropriate funds for three (3) new Helicopter Pilot positions to support the Kaua‘i Fire Department (KFD) public-safety aviation an&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: In Committee → Second Reading&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3012/2026-12-11T16:17:34+00:00</id>
+    <title>Bill 3012 (Kauaʻi): In Committee → Second Reading</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;A BILL FOR AN ORDINANCE AMENDING CHAPTER 19, ARTICLE 4, KAUA‘I COUNTY CODE 1987, AS AMENDED, RELATING TO FEES (Approved.) 3. FINANCE &amp;amp; ECONOMIC DEVELOPMENT COMMITTEE: a. CR-FED 2027-01 : on&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: In Committee → Second Reading&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3011/2026-12-11T16:17:34+00:00</id>
+    <title>Bill 3011 (Kauaʻi): In Committee → Second Reading</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;A BILL FOR AN ORDINANCE AMENDING CHAPTER 19, ARTICLE 2, KAUA‘I COUNTY CODE 1987, AS AMENDED, RELATING TO CAMPING ON COUNTY PARKS AND PROPERTIES (Approved.) 2. b. CR-PRT 2027-02: on&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Status: In Committee → Second Reading&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2026-16/2026-12-11T16:17:34+00:00</id>
+    <title>Resolution 2026-16 (Kauaʻi): On agenda 2026-12-16</title>
+    <updated>2026-12-11T16:17:34+00:00</updated>
+    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION AUTHORIZING THE ACQUISITION OF A PUBLIC PEDESTRIAN BEACH ACCESS EASEMENT IN LAND REQUIRED FOR PUBLIC USE TO WIT: A PUBLIC PEDESTRIAN BEACH ACCESS TO ‘ALIOMANU BAY, ANAHOLA, COUNTY OF KAUA‘I, HAWAI‘I, AND DETERMINING AND DECLARING THE NECESSITY OF THE ACQUISITION THEREOF BY EMINENT DOMAIN (Deferred October 14, 2026)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-088/2026-12-11T16:17:28+00:00</id>
+    <title>New: Ordinance 2026-088 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-11T16:17:28+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140517&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-07&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140517&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-087/2026-12-11T16:17:28+00:00</id>
+    <title>New: Ordinance 2026-087 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-11T16:17:28+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140516&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-07&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140516&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-086/2026-12-11T16:17:27+00:00</id>
+    <title>New: Ordinance 2026-086 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-11T16:17:27+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140515&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-07&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140515&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-085/2026-12-11T16:17:27+00:00</id>
+    <title>New: Ordinance 2026-085 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-11T16:17:27+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140514&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-07&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140514&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-084/2026-12-11T16:17:26+00:00</id>
+    <title>New: Ordinance 2026-084 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-11T16:17:26+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140513&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-07&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140513&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-083/2026-12-11T16:17:26+00:00</id>
+    <title>New: Ordinance 2026-083 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-11T16:17:26+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140431&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-03&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140431&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-082/2026-12-11T16:17:26+00:00</id>
+    <title>New: Ordinance 2026-082 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-11T16:17:26+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140430&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-03&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140430&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-081/2026-12-11T16:17:25+00:00</id>
+    <title>New: Ordinance 2026-081 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-11T16:17:25+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140429&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-03&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140429&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-080/2026-12-11T16:17:25+00:00</id>
+    <title>New: Ordinance 2026-080 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-11T16:17:25+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140428&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-03&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140428&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-079/2026-12-11T16:17:24+00:00</id>
+    <title>New: Ordinance 2026-079 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-11T16:17:24+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140427&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-03&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140427&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-078/2026-12-11T16:17:24+00:00</id>
+    <title>New: Ordinance 2026-078 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-11T16:17:24+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140426&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-03&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140426&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-17-2026-2028/2026-12-11T16:17:12+00:00</id>
+    <title>New: Resolution 17 (2026-2028) (Hawaiʻi County) — now tracked</title>
+    <updated>2026-12-11T16:17:12+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140473&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140473&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-16-2026-2028/2026-12-11T16:17:12+00:00</id>
+    <title>Resolution 16 (2026-2028) (Hawaiʻi County): updated</title>
+    <updated>2026-12-11T16:17:12+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140199&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 16-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140199&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140199&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-15-2026-2028/2026-12-09T16:19:28+00:00</id>
-    <title>Resolution 15 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 15-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:28+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-15-2026-2028/2026-12-11T16:17:11+00:00</id>
+    <title>Resolution 15 (2026-2028) (Hawaiʻi County): updated</title>
+    <updated>2026-12-11T16:17:11+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140178&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 15-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140178&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140178&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-14-2026-2028/2026-12-09T16:19:27+00:00</id>
-    <title>Resolution 14 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 14-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:27+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-14-2026-2028/2026-12-11T16:17:11+00:00</id>
+    <title>Resolution 14 (2026-2028) (Hawaiʻi County): updated</title>
+    <updated>2026-12-11T16:17:11+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140197&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 14-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140197&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140197&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-13-2026-2028/2026-12-09T16:19:27+00:00</id>
-    <title>Resolution 13 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 13-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:27+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-13-2026-2028/2026-12-11T16:17:10+00:00</id>
+    <title>Resolution 13 (2026-2028) (Hawaiʻi County): updated</title>
+    <updated>2026-12-11T16:17:10+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140195&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 13-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140195&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140195&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-12-2026-2028/2026-12-09T16:19:26+00:00</id>
-    <title>Resolution 12 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 12-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:26+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140009&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 12-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140009&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-11-2026-2028/2026-12-09T16:19:26+00:00</id>
-    <title>Resolution 11 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 11-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:26+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140008&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 11-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140008&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-10-2026-2028/2026-12-09T16:19:25+00:00</id>
-    <title>Resolution 10 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 10-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:25+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140007&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 10-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140007&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-9-2026-2028/2026-12-09T16:19:25+00:00</id>
-    <title>Resolution 9 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 9-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:25+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140006&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 9-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140006&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-8-2026-2028/2026-12-09T16:19:24+00:00</id>
-    <title>Resolution 8 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 8-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:24+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140005&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 8-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140005&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-7-2026-2028/2026-12-09T16:19:24+00:00</id>
-    <title>Resolution 7 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 7-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:24+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140004&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 7-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140004&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-6-2026-2028/2026-12-09T16:19:23+00:00</id>
-    <title>Resolution 6 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 6-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:23+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140003&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 6-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140003&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-5-2026-2028/2026-12-09T16:19:22+00:00</id>
-    <title>Resolution 5 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 5-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:22+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140002&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 5-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140002&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-4-2026-2028/2026-12-09T16:19:22+00:00</id>
-    <title>Resolution 4 (2026-2028) (Hawaiʻi County): Council:  Amended to Draft 2 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:22+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140001&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Amended to Draft 2 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140001&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-3-2026-2028/2026-12-09T16:19:21+00:00</id>
-    <title>Resolution 3 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 3-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:21+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139991&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 3-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139991&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-2-2026-2028/2026-12-09T16:19:21+00:00</id>
-    <title>Resolution 2 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 2-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:21+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139990&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 2-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139990&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-1-2026-2028/2026-12-09T16:19:20+00:00</id>
-    <title>Resolution 1 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 1-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:20+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139989&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 1-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139989&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-775-2024-2026/2026-12-09T16:19:20+00:00</id>
-    <title>Resolution 775 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 775-26 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:20+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139962&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 775-26 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139962&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-774-2024-2026/2026-12-09T16:19:19+00:00</id>
-    <title>Resolution 774 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 774-26 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:19+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139961&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 774-26 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139961&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-773-2024-2026/2026-12-09T16:19:19+00:00</id>
-    <title>Resolution 773 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 773-26 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:19+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139960&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 773-26 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139960&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-772-2024-2026/2026-12-09T16:19:18+00:00</id>
-    <title>Resolution 772 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 772-26 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:18+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139959&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 772-26 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139959&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-771-2024-2026/2026-12-09T16:19:18+00:00</id>
-    <title>Resolution 771 (2024-2026) (Hawaiʻi County): Council:  Adopts 771-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:18+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-771-2024-2026/2026-12-11T16:17:10+00:00</id>
+    <title>Resolution 771 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:10+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139727&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts 771-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts 771-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139727&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-770-2024-2026/2026-12-09T16:19:17+00:00</id>
-    <title>Resolution 770 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 770-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:17+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-770-2024-2026/2026-12-11T16:17:09+00:00</id>
+    <title>Resolution 770 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:09+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139676&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 770-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 770-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139676&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-769-2024-2026/2026-12-09T16:19:17+00:00</id>
-    <title>Resolution 769 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 769-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:17+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-769-2024-2026/2026-12-11T16:17:09+00:00</id>
+    <title>Resolution 769 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:09+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139610&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 769-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 769-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139610&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-768-2024-2026/2026-12-09T16:19:16+00:00</id>
-    <title>Resolution 768 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 768-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:16+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-768-2024-2026/2026-12-11T16:17:08+00:00</id>
+    <title>Resolution 768 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:08+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139608&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 768-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 768-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139608&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-767-2024-2026/2026-12-09T16:19:15+00:00</id>
-    <title>Resolution 767 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 767-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:15+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-767-2024-2026/2026-12-11T16:17:08+00:00</id>
+    <title>Resolution 767 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:08+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139606&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 767-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 767-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139606&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-766-2024-2026/2026-12-09T16:19:15+00:00</id>
-    <title>Resolution 766 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 766-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:15+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-766-2024-2026/2026-12-11T16:17:07+00:00</id>
+    <title>Resolution 766 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:07+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139604&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 766-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 766-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139604&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-765-2024-2026/2026-12-09T16:19:14+00:00</id>
-    <title>Resolution 765 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 765-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:14+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-765-2024-2026/2026-12-11T16:17:07+00:00</id>
+    <title>Resolution 765 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:07+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139602&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 765-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 765-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139602&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-764-2024-2026/2026-12-09T16:19:14+00:00</id>
-    <title>Resolution 764 (2024-2026) (Hawaiʻi County): Council:  Adopts 764-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:14+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-764-2024-2026/2026-12-11T16:17:06+00:00</id>
+    <title>Resolution 764 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:06+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139600&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts 764-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts 764-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139600&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-763-2024-2026/2026-12-09T16:19:13+00:00</id>
-    <title>Resolution 763 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 763-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:13+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-763-2024-2026/2026-12-11T16:17:06+00:00</id>
+    <title>Resolution 763 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:06+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139598&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 763-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 763-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139598&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-762-2024-2026/2026-12-09T16:19:13+00:00</id>
-    <title>Resolution 762 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 762-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:13+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-762-2024-2026/2026-12-11T16:17:05+00:00</id>
+    <title>Resolution 762 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:05+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139596&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 762-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 762-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139596&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-761-2024-2026/2026-12-09T16:19:12+00:00</id>
-    <title>Resolution 761 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 761-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-761-2024-2026/2026-12-11T16:17:05+00:00</id>
+    <title>Resolution 761 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:05+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139594&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 761-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 761-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139594&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-760-2024-2026/2026-12-09T16:19:12+00:00</id>
-    <title>Resolution 760 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 760-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:12+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-760-2024-2026/2026-12-11T16:17:04+00:00</id>
+    <title>Resolution 760 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:04+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139592&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 760-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 760-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139592&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-759-2024-2026/2026-12-09T16:19:11+00:00</id>
-    <title>Resolution 759 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 759-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:11+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-759-2024-2026/2026-12-11T16:17:03+00:00</id>
+    <title>Resolution 759 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:03+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139590&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 759-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 759-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139590&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-758-2024-2026/2026-12-09T16:19:11+00:00</id>
-    <title>Resolution 758 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 758-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:11+00:00</updated>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-758-2024-2026/2026-12-11T16:17:03+00:00</id>
+    <title>Resolution 758 (2024-2026) (Hawaiʻi County): — → Adopted</title>
+    <updated>2026-12-11T16:17:03+00:00</updated>
     <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139588&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 758-26 - 12/2/2026&lt;/p&gt;
+    <content type="html">&lt;p&gt;Status: — → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Adopts Res. 758-26 - 12/2/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139588&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-757-2024-2026/2026-12-09T16:19:10+00:00</id>
-    <title>Resolution 757 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 757-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:10+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139586&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 757-26 - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139586&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-756-2024-2026/2026-12-09T16:19:10+00:00</id>
-    <title>Resolution 756 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 756-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:10+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139584&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 756-26 - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139584&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-755-2024-2026/2026-12-09T16:19:09+00:00</id>
-    <title>Resolution 755 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 755-26 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:09+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139582&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 755-26 - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139582&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-754-2024-2026/2026-12-09T16:19:09+00:00</id>
-    <title>Resolution 754 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 754-26 &amp; GOEAC-172 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:09+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138825&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 754-26 &amp;amp; GOEAC-172 - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138825&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-742-2024-2026/2026-12-09T16:19:08+00:00</id>
-    <title>Resolution 742 (2024-2026) (Hawaiʻi County): Council:  Adopts Res. 742-26 &amp; FC-207 - 12/2/2026</title>
-    <updated>2026-12-09T16:19:08+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138618&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 742-26 &amp;amp; FC-207 - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138618&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-216-2024-2026/2026-12-09T16:16:22+00:00</id>
-    <title>Bill 216 (2024-2026) (Hawaiʻi County): Passed First Reading → Passed Second Reading</title>
-    <updated>2026-12-09T16:16:22+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138828&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Status: Passed First Reading → Passed Second Reading&lt;/p&gt;
-&lt;p&gt;Latest action: Council:  Bill 216 passes second and final reading - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138828&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-215-2024-2026/2026-12-09T16:16:22+00:00</id>
-    <title>Bill 215 (2024-2026) (Hawaiʻi County): Council:  Bill 215 passes first reading; adopts FC-210 - 12/2/2026</title>
-    <updated>2026-12-09T16:16:22+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138751&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Bill 215 passes first reading; adopts FC-210 - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138751&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-214-2024-2026/2026-12-09T16:16:21+00:00</id>
-    <title>Bill 214 (2024-2026) (Hawaiʻi County): Council:  Bill 214 passes first reading; adopts FC-209 - 12/2/2026</title>
-    <updated>2026-12-09T16:16:21+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138622&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Bill 214 passes first reading; adopts FC-209 - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138622&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-213-2024-2026/2026-12-09T16:16:21+00:00</id>
-    <title>Bill 213 (2024-2026) (Hawaiʻi County): Council:  Bill 213 passes first reading; adopts FC-208 - 12/2/2026</title>
-    <updated>2026-12-09T16:16:21+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138620&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Bill 213 passes first reading; adopts FC-208 - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138620&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-212-2024-2026/2026-12-09T16:16:20+00:00</id>
-    <title>Bill 212 (2024-2026) (Hawaiʻi County): Passed First Reading → Passed Second Reading</title>
-    <updated>2026-12-09T16:16:20+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138348&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Status: Passed First Reading → Passed Second Reading&lt;/p&gt;
-&lt;p&gt;Latest action: Council: Bill 212 passes second and final reading - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138348&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-211-2024-2026/2026-12-09T16:16:19+00:00</id>
-    <title>Bill 211 (2024-2026) (Hawaiʻi County): Passed First Reading → Passed Second Reading</title>
-    <updated>2026-12-09T16:16:19+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138206&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Status: Passed First Reading → Passed Second Reading&lt;/p&gt;
-&lt;p&gt;Latest action: Council:  Bill 211 passes second and final reading - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138206&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-210-2024-2026/2026-12-09T16:16:19+00:00</id>
-    <title>Bill 210 (2024-2026) (Hawaiʻi County): Passed First Reading → Passed Second Reading</title>
-    <updated>2026-12-09T16:16:19+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138203&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Status: Passed First Reading → Passed Second Reading&lt;/p&gt;
-&lt;p&gt;Latest action: Council:  Bill 210 passes second and final reading - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138203&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-209-2024-2026/2026-12-09T16:16:18+00:00</id>
-    <title>Bill 209 (2024-2026) (Hawaiʻi County): Passed First Reading → Passed Second Reading</title>
-    <updated>2026-12-09T16:16:18+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138253&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Status: Passed First Reading → Passed Second Reading&lt;/p&gt;
-&lt;p&gt;Latest action: Council:  Bill 209 passes second and final reading - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138253&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-208-2024-2026/2026-12-09T16:16:18+00:00</id>
-    <title>Bill 208 (2024-2026) (Hawaiʻi County): Passed First Reading → Passed Second Reading</title>
-    <updated>2026-12-09T16:16:18+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138125&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Status: Passed First Reading → Passed Second Reading&lt;/p&gt;
-&lt;p&gt;Latest action: Council:  Bill 208 passes second and final reading - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138125&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-207-2024-2026/2026-12-09T16:16:17+00:00</id>
-    <title>Bill 207 (2024-2026) (Hawaiʻi County): Passed First Reading → —</title>
-    <updated>2026-12-09T16:16:17+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140349&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Status: Passed First Reading → —&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140349&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-183-2024-2026/2026-12-09T16:16:14+00:00</id>
-    <title>Bill 183 (2024-2026) (Hawaiʻi County): Passed First Reading → Postponed</title>
-    <updated>2026-12-09T16:16:14+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1137844&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDS CHAPTER 21, ARTICLES 1 AND 4, OF THE HAWAIʻI COUNTY CODE 1983 (2016 EDITION, AS AMENDED), RELATING TO SEWER SERVICE CHARGES&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Increases wastewater service rates and establishes a new service class with new service rates for hotels.&lt;/p&gt;
-&lt;p&gt;Status: Passed First Reading → Postponed&lt;/p&gt;
-&lt;p&gt;Latest action: Council:  Postponed to 12/16/2026 - 12/2/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1137844&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-170-2024-2026/2026-12-09T16:16:12+00:00</id>
-    <title>Bill 170 (2024-2026) (Hawaiʻi County): Passed First Reading → —</title>
-    <updated>2026-12-09T16:16:12+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139576&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDS CHAPTER 25, ARTICLE 1, OF THE HAWAIʻI COUNTY CODE 1983 (2016 EDITION, AS AMENDED), RELATING TO ZONING&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Distinguishes data centers from data processing facilities for zoning and land use purposes; defines “data center.”&lt;/p&gt;
-&lt;p&gt;Status: Passed First Reading → —&lt;/p&gt;
-&lt;p&gt;Latest action: Council:  Amended to Draft 3 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1139576&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill061-26/2026-12-09T16:15:09+00:00</id>
-    <title>BILL061(26) (Honolulu): CCL/PH → PUBLISH</title>
-    <updated>2026-12-09T16:15:09+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3888"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO REAL PROPERTY TAXATION.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Repeals the 15-year limitation on the availability of the RPT exemption for qualifying affordable rental dwelling units or housing units. Allows the RPT exemption to instead continue for as long as the affordable housing rental project is subject to an affordable housing agreement or a declaration of restrictive covenants. Makes conforming amendments.&lt;/p&gt;
-&lt;p&gt;Status: CCL/PH → PUBLISH&lt;/p&gt;
-&lt;p&gt;Latest action: Second reading notice published in the Honolulu Star-Advertiser.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3888"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill064-24/2026-12-09T16:15:07+00:00</id>
-    <title>BILL064(24) (Honolulu): — → FILE</title>
-    <updated>2026-12-09T16:15:07+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3150"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO DOWN PAYMENT LOANS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Requires that a down payment loan program utilizing City general funds be established.  Requires the DCS Director to adopt rules.&lt;/p&gt;
-&lt;p&gt;Status: — → FILE&lt;/p&gt;
-&lt;p&gt;Latest action: Filed pursuant to ROH SEC 1-2.4 which sets a two-year filing period on pending bills.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3150"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill055-26/2026-12-07T16:15:10+00:00</id>
-    <title>BILL055(26) (Honolulu): CCL → MAYOR</title>
-    <updated>2026-12-07T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3813"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;TO REZONE LAND SITUATED AT WAIKĪKĪ, HONOLULU, OʻAHU, HAWAIʻI.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: CCL → MAYOR&lt;/p&gt;
-&lt;p&gt;Latest action: Deadline for Mayor to return Bill is 12/18/26.
-Transmitted to Mayor for his approval or otherwise.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3813"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill058-26/2026-12-07T16:15:09+00:00</id>
-    <title>BILL058(26) (Honolulu): CCL → MAYOR</title>
-    <updated>2026-12-07T16:15:09+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3839"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO SHARED MICROMOBILITY VEHICLES.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Allows the City to remove SMVs from City property and roadways in the Waikiki Special District without prior notice to SMV operators.&lt;/p&gt;
-&lt;p&gt;Status: CCL → MAYOR&lt;/p&gt;
-&lt;p&gt;Latest action: Deadline for Mayor to return Bill is 12/18/26.
-Transmitted to Mayor for his approval or otherwise.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3839"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:kauai-resolution-2027-04/2026-12-04T16:17:10+00:00</id>
-    <title>New: Resolution 2027-04 (Kauaʻi) — On agenda 2026-12-09</title>
-    <updated>2026-12-04T16:17:10+00:00</updated>
-    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1675"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RESOLUTION APPOINTING FERN HOLLAND AS REPRESENTATIVE AND MICHELLE K. CORREA AS THE ALTERNATE TO THE EXECUTIVE COMMITTEE OF THE HAWAI‘I STATE ASSOCIATION OF COUNTIES&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Latest action: On agenda 2026-12-09&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1675"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3014/2026-12-04T16:17:10+00:00</id>
-    <title>Bill 3014 (Kauaʻi): First Reading → In Committee</title>
-    <updated>2026-12-04T16:17:10+00:00</updated>
-    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1676"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;A BILL FOR AN ORDINANCE TO ESTABLISH A NEW ARTICLE 5, CHAPTER 4, KAUA‘I COUNTY CODE 1987, AS AMENDED, RELATING TO THE COUNTY SEAL&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: First Reading → In Committee&lt;/p&gt;
-&lt;p&gt;Latest action: On agenda 2026-12-09&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1676"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3013/2026-12-04T16:17:10+00:00</id>
-    <title>Bill 3013 (Kauaʻi): First Reading → In Committee</title>
-    <updated>2026-12-04T16:17:10+00:00</updated>
-    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1676"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;For An Ordinance Amending Ordinance No. B-2026-917, As Amended, Relating To The Operating Budget Of The County Of Kaua‘i, State Of Hawai‘i, For The Fiscal Year July 1, 2026 Through June 30, 2027, By Revising The Amounts Estimated In The General Fund, to establish and appropriate funds for three (3) new Helicopter Pilot positions to support the Kaua‘i Fire Department (KFD) public-safety aviation an&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: First Reading → In Committee&lt;/p&gt;
-&lt;p&gt;Latest action: On agenda 2026-12-09&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1676"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3012/2026-12-04T16:17:10+00:00</id>
-    <title>Bill 3012 (Kauaʻi): Second Reading → In Committee</title>
-    <updated>2026-12-04T16:17:10+00:00</updated>
-    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1676"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;A BILL FOR AN ORDINANCE AMENDING CHAPTER 19, ARTICLE 4, KAUA‘I COUNTY CODE 1987, AS AMENDED, RELATING TO FEES (Referred November 25, 2026) C. PLANNING COMMITTEE&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: Second Reading → In Committee&lt;/p&gt;
-&lt;p&gt;Latest action: On agenda 2026-12-09&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1676"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3011/2026-12-04T16:17:10+00:00</id>
-    <title>Bill 3011 (Kauaʻi): Second Reading → In Committee</title>
-    <updated>2026-12-04T16:17:10+00:00</updated>
-    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1676"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;A BILL FOR AN ORDINANCE AMENDING CHAPTER 19, ARTICLE 2, KAUA‘I COUNTY CODE 1987, AS AMENDED, RELATING TO CAMPING ON COUNTY PARKS AND PROPERTIES (Referred November 25, 2026)&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: Second Reading → In Committee&lt;/p&gt;
-&lt;p&gt;Latest action: On agenda 2026-12-09&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1676"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

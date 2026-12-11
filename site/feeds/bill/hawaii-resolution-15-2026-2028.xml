@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:hawaii-appleseed.github.io,2026:feeds/bill/hawaii-resolution-15-2026-2028.xml</id>
   <title>Resolution 15 (2026-2028) — Hawaiʻi County</title>
-  <updated>2026-12-09T16:19:28+00:00</updated>
+  <updated>2026-12-11T16:17:11+00:00</updated>
   <link rel="self" href="https://hawaii-appleseed.github.io/Tracker/feeds/bill/hawaii-resolution-15-2026-2028.xml"/>
   <link rel="alternate" href="https://hawaii-appleseed.github.io/Tracker/"/>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-15-2026-2028/2026-12-11T16:17:11+00:00</id>
+    <title>Resolution 15 (2026-2028) (Hawaiʻi County): updated</title>
+    <updated>2026-12-11T16:17:11+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140178&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140178&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-15-2026-2028/2026-12-09T16:19:28+00:00</id>
     <title>Resolution 15 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 15-27 - 12/7/2026</title>
