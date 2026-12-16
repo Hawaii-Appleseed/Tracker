@@ -2,9 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:hawaii-appleseed.github.io,2026:feeds/hawaii.xml</id>
   <title>Bill Tracker — Hawaiʻi County</title>
-  <updated>2026-12-11T16:17:28+00:00</updated>
+  <updated>2026-12-16T16:17:49+00:00</updated>
   <link rel="self" href="https://hawaii-appleseed.github.io/Tracker/feeds/hawaii.xml"/>
   <link rel="alternate" href="https://hawaii-appleseed.github.io/Tracker/"/>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-4-2026-2028/2026-12-16T16:17:49+00:00</id>
+    <title>Resolution 4 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 4-27, Draft 2 - 12/7/2026</title>
+    <updated>2026-12-16T16:17:49+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140577&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 4-27, Draft 2 - 12/7/2026&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140577&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-088/2026-12-11T16:17:28+00:00</id>
     <title>New: Ordinance 2026-088 (Hawaiʻi County) — Enacted</title>
@@ -425,13 +433,5 @@
 &lt;p&gt;Status: — → Passed First Reading&lt;/p&gt;
 &lt;p&gt;Latest action: Council:  Bill 170, Draft 3, passes first reading; adopts PCPLUED-21 - 12/7/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140453&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-16-2026-2028/2026-12-09T16:19:28+00:00</id>
-    <title>Resolution 16 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 16-27 - 12/7/2026</title>
-    <updated>2026-12-09T16:19:28+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140199&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 16-27 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140199&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
