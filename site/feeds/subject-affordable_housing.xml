@@ -2,9 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:hawaii-appleseed.github.io,2026:feeds/subject-affordable_housing.xml</id>
   <title>Bill Tracker — Affordable Housing bills</title>
-  <updated>2026-12-14T16:15:09+00:00</updated>
+  <updated>2026-12-18T16:15:56+00:00</updated>
   <link rel="self" href="https://hawaii-appleseed.github.io/Tracker/feeds/subject-affordable_housing.xml"/>
   <link rel="alternate" href="https://hawaii-appleseed.github.io/Tracker/"/>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-170-2024-2026/2026-12-18T16:15:56+00:00</id>
+    <title>Bill 170 (2024-2026) (Hawaiʻi County): Passed First Reading → Passed Second Reading</title>
+    <updated>2026-12-18T16:15:56+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140453&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDS CHAPTER 25, ARTICLE 1, OF THE HAWAIʻI COUNTY CODE 1983 (2016 EDITION, AS AMENDED), RELATING TO ZONING&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Distinguishes data centers from data processing facilities for zoning and land use purposes; defines “data center.”&lt;/p&gt;
+&lt;p&gt;Status: Passed First Reading → Passed Second Reading&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Bill 170, Draft 3, passes second &amp;amp; final reading - 12/16/2026&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140453&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill055-26/2026-12-14T16:15:09+00:00</id>
     <title>BILL055(26) (Honolulu): MAYOR → PUBLISH</title>
@@ -510,15 +521,5 @@ Reported out for passage on second reading and scheduling of a public hearing as
     <link rel="alternate" href="https://mauicounty.legistar.com/Gateway.aspx?M=L&amp;ID=16402"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;BILL 169 (2026), BILL 170 (2026), BILL 171 (2026), AND BILL 172 (2026), COMMUNITY PLAN AMENDMENTS AND CHANGES IN ZONING FOR CERTAIN TIMESHARE, LEASEHOLD, AND OTHER PROPERTIES IN THE A-1 AND A-2 APARTMENT DISTRICT AND HANA KAI MAUI, AS RECOMMENDED BY THE MAUI PLANNING COMMISSION  (HLU-27)&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://mauicounty.legistar.com/Gateway.aspx?M=L&amp;amp;ID=16402"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3004/2026-11-13T16:20:40+00:00</id>
-    <title>Bill 3004 (Kauaʻi): First Reading → In Committee</title>
-    <updated>2026-11-13T16:20:40+00:00</updated>
-    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1667"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;For An Ordinance Amending Chapter 8, Kaua‘i County Code 1987, As Amended, By Establishing A New Article Relating To Condominium Property Regimes. (Copies of the Draft Ordinance for Zoning Amendment (ZA-2026-5); Planning Commission’s Agendas dated May 12, 2026 and August 11, 2026; Director’s Report dated May 12, 2026; Supplemental #1 and #2 Director’s Reports dated August 4, 2026 and August 7, 2026&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: First Reading → In Committee&lt;/p&gt;
-&lt;p&gt;Latest action: On agenda 2026-11-18&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1667"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
