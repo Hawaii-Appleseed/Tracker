@@ -2,9 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:hawaii-appleseed.github.io,2026:feeds/all.xml</id>
   <title>Hawaiʻi County Bill Tracker — all updates</title>
-  <updated>2026-12-18T16:17:21+00:00</updated>
+  <updated>2026-12-21T16:19:28+00:00</updated>
   <link rel="self" href="https://hawaii-appleseed.github.io/Tracker/feeds/all.xml"/>
   <link rel="alternate" href="https://hawaii-appleseed.github.io/Tracker/"/>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-089/2026-12-21T16:19:28+00:00</id>
+    <title>New: Ordinance 2026-089 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-21T16:19:28+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140840&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-17&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140840&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-16-2026-2028/2026-12-18T16:17:21+00:00</id>
     <title>Resolution 16 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 16-27 - 12/16/2026</title>
@@ -539,16 +547,6 @@ Cultural Advisory Council established by 2026 Charter Amendment Question 3. Prov
     <updated>2026-12-11T16:17:34+00:00</updated>
     <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;A BILL FOR AN ORDINANCE AMENDING CHAPTER 19, ARTICLE 4, KAUA‘I COUNTY CODE 1987, AS AMENDED, RELATING TO FEES (Approved.) 3. FINANCE &amp;amp; ECONOMIC DEVELOPMENT COMMITTEE: a. CR-FED 2027-01 : on&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: In Committee → Second Reading&lt;/p&gt;
-&lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:kauai-bill-3011/2026-12-11T16:17:34+00:00</id>
-    <title>Bill 3011 (Kauaʻi): In Committee → Second Reading</title>
-    <updated>2026-12-11T16:17:34+00:00</updated>
-    <link rel="alternate" href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1682"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;A BILL FOR AN ORDINANCE AMENDING CHAPTER 19, ARTICLE 2, KAUA‘I COUNTY CODE 1987, AS AMENDED, RELATING TO CAMPING ON COUNTY PARKS AND PROPERTIES (Approved.) 2. b. CR-PRT 2027-02: on&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Status: In Committee → Second Reading&lt;/p&gt;
 &lt;p&gt;Latest action: On agenda 2026-12-16&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://kauai.granicus.com/AgendaViewer.php?view_id=2&amp;amp;event_id=1682"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
