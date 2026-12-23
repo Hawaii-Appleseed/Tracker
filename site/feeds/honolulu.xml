@@ -2,9 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:hawaii-appleseed.github.io,2026:feeds/honolulu.xml</id>
   <title>Bill Tracker — Honolulu</title>
-  <updated>2026-12-18T16:15:08+00:00</updated>
+  <updated>2026-12-23T16:15:09+00:00</updated>
   <link rel="self" href="https://hawaii-appleseed.github.io/Tracker/feeds/honolulu.xml"/>
   <link rel="alternate" href="https://hawaii-appleseed.github.io/Tracker/"/>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-288/2026-12-23T16:15:09+00:00</id>
+    <title>New: RES26-288 (Honolulu) — INTRO</title>
+    <updated>2026-12-23T16:15:09+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3933"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;GRANTING A SPECIAL MANAGEMENT AREA MAJOR PERMIT TO ALLOW THE CONSTRUCTION OF A TWO-STORY ACCESSORY DWELLING UNIT AND GARAGE, A NEW INDIVIDUAL WASTEWATER SYSTEM, AND RENOVATIONS TO AN EXISTING DWELLING IN WAIʻALUA, OʻAHU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3933"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-287/2026-12-23T16:15:09+00:00</id>
+    <title>New: RES26-287 (Honolulu) — INTRO</title>
+    <updated>2026-12-23T16:15:09+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3932"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO THE OFFICERS OF THE COUNCIL OF THE CITY AND COUNTY OF HONOLULU.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3932"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill069-26/2026-12-23T16:15:08+00:00</id>
+    <title>New: BILL069(26) (Honolulu) — INTRO</title>
+    <updated>2026-12-23T16:15:08+00:00</updated>
+    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3934"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;TO REZONE LAND SITUATED AT HONOULIULI ʻEWA, OʻAHU, HAWAIʻI.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Latest action: Introduced.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3934"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:hawaii-appleseed.github.io,2026:honolulu-bill068-26/2026-12-18T16:15:08+00:00</id>
     <title>New: BILL068(26) (Honolulu) — INTRO</title>
@@ -481,35 +508,5 @@ Transmitted to Mayor for his approval or otherwise.&lt;/p&gt;
 &lt;p&gt;Status: ILA → CCL&lt;/p&gt;
 &lt;p&gt;Latest action: Committee report and Resolution were adopted.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3917"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-275/2026-12-04T16:15:11+00:00</id>
-    <title>RES26-275 (Honolulu): PUBLISH → CCL/PH</title>
-    <updated>2026-12-04T16:15:11+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3916"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;CONFIRMING THE REAPPOINTMENT OF BUTCH GALDEIRA TO SERVE ON THE FIRE COMMISSION OF THE CITY AND COUNTY OF HONOLULU.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: PUBLISH → CCL/PH&lt;/p&gt;
-&lt;p&gt;Latest action: Public hearing closed and referred to Committee.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3916"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-277/2026-12-04T16:15:10+00:00</id>
-    <title>RES26-277 (Honolulu): INTRO → CCL</title>
-    <updated>2026-12-04T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3919"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;URGING THE STATE OF HAWAIʻI DEPARTMENT OF HEALTH TO CONTINUE TO INVESTIGATE THE PUBLIC HEALTH AND ENVIRONMENTAL IMPACTS OF THE SEPTEMBER 2026 WAIAWA, PEARL CITY, JUNKYARD FIRE AND COORDINATE WITH THE STATE OF HAWAIʻI DEPARTMENT OF THE ATTORNEY GENERAL TO ENFORCE APPLICABLE LAWS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → CCL&lt;/p&gt;
-&lt;p&gt;Latest action: Adopted.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3919"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:honolulu-res26-283/2026-12-04T16:15:10+00:00</id>
-    <title>RES26-283 (Honolulu): INTRO → CCL</title>
-    <updated>2026-12-04T16:15:10+00:00</updated>
-    <link rel="alternate" href="https://hnldoc.ehawaii.gov/hnldoc/measure/3926"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;RELATING TO THE TRANSFER OF FUNDS.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Status: INTRO → CCL&lt;/p&gt;
-&lt;p&gt;Latest action: Adopted.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hnldoc.ehawaii.gov/hnldoc/measure/3926"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
