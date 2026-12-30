@@ -2,9 +2,123 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:hawaii-appleseed.github.io,2026:feeds/hawaii.xml</id>
   <title>Bill Tracker — Hawaiʻi County</title>
-  <updated>2026-12-25T16:16:31+00:00</updated>
+  <updated>2026-12-30T16:18:41+00:00</updated>
   <link rel="self" href="https://hawaii-appleseed.github.io/Tracker/feeds/hawaii.xml"/>
   <link rel="alternate" href="https://hawaii-appleseed.github.io/Tracker/"/>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-095/2026-12-30T16:18:41+00:00</id>
+    <title>New: Ordinance 2026-095 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-30T16:18:41+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1141082&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-22&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1141082&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-094/2026-12-30T16:18:40+00:00</id>
+    <title>New: Ordinance 2026-094 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-30T16:18:40+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1141081&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-22&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1141081&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-093/2026-12-30T16:18:40+00:00</id>
+    <title>New: Ordinance 2026-093 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-30T16:18:40+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1141080&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-22&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1141080&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-092/2026-12-30T16:18:40+00:00</id>
+    <title>New: Ordinance 2026-092 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-30T16:18:40+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1141079&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-22&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1141079&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-090/2026-12-30T16:18:39+00:00</id>
+    <title>New: Ordinance 2026-090 (Hawaiʻi County) — Enacted</title>
+    <updated>2026-12-30T16:18:39+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1141077&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-22&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1141077&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-216-2024-2026/2026-12-30T16:16:09+00:00</id>
+    <title>Bill 216 (2024-2026) (Hawaiʻi County): Passed Second Reading → Adopted</title>
+    <updated>2026-12-30T16:16:09+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138828&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Status: Passed Second Reading → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Bill 216 passes second and final reading - 12/2/2026&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138828&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-212-2024-2026/2026-12-30T16:16:08+00:00</id>
+    <title>Bill 212 (2024-2026) (Hawaiʻi County): Passed Second Reading → Adopted</title>
+    <updated>2026-12-30T16:16:08+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138348&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Status: Passed Second Reading → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council: Bill 212 passes second and final reading - 12/2/2026&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138348&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-211-2024-2026/2026-12-30T16:16:08+00:00</id>
+    <title>Bill 211 (2024-2026) (Hawaiʻi County): Passed Second Reading → Adopted</title>
+    <updated>2026-12-30T16:16:08+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138206&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Status: Passed Second Reading → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Bill 211 passes second and final reading - 12/2/2026&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138206&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-210-2024-2026/2026-12-30T16:16:07+00:00</id>
+    <title>Bill 210 (2024-2026) (Hawaiʻi County): Passed Second Reading → Adopted</title>
+    <updated>2026-12-30T16:16:07+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138203&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Status: Passed Second Reading → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Bill 210 passes second and final reading - 12/2/2026&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138203&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-209-2024-2026/2026-12-30T16:16:06+00:00</id>
+    <title>Bill 209 (2024-2026) (Hawaiʻi County): Passed Second Reading → Adopted</title>
+    <updated>2026-12-30T16:16:06+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138253&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Status: Passed Second Reading → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Bill 209 passes second and final reading - 12/2/2026&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138253&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-208-2024-2026/2026-12-30T16:16:06+00:00</id>
+    <title>Bill 208 (2024-2026) (Hawaiʻi County): Passed Second Reading → Adopted</title>
+    <updated>2026-12-30T16:16:06+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138125&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Status: Passed Second Reading → Adopted&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Bill 208 passes second and final reading - 12/2/2026&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138125&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-207-2024-2026/2026-12-30T16:16:05+00:00</id>
+    <title>Bill 207 (2024-2026) (Hawaiʻi County): — → Passed Second Reading</title>
+    <updated>2026-12-30T16:16:05+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140944&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;Status: — → Passed Second Reading&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Bill 207, Draft 4 passes second &amp;amp; final reading - 12/16/2026&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140944&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-183-2024-2026/2026-12-30T16:16:03+00:00</id>
+    <title>Bill 183 (2024-2026) (Hawaiʻi County): — → Postponed</title>
+    <updated>2026-12-30T16:16:03+00:00</updated>
+    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140949&amp;dbid=0"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDS CHAPTER 21, ARTICLES 1 AND 4, OF THE HAWAIʻI COUNTY CODE 1983 (2016 EDITION, AS AMENDED), RELATING TO SEWER SERVICE CHARGES&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Increases wastewater service rates and establishes a new service class with new service rates for hotels.&lt;/p&gt;
+&lt;p&gt;Status: — → Postponed&lt;/p&gt;
+&lt;p&gt;Latest action: Council:  Postponed to 1/6/2027 - 12/16/2026&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140949&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-26-2026-2028/2026-12-25T16:16:31+00:00</id>
     <title>New: Resolution 26 (2026-2028) (Hawaiʻi County) — now tracked</title>
@@ -308,117 +422,5 @@
     <content type="html">&lt;p&gt;Status: Passed First Reading → Passed Second Reading&lt;/p&gt;
 &lt;p&gt;Latest action: Council:  Bill 215 passes second &amp;amp; final reading - 12/16/2026&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138751&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-214-2024-2026/2026-12-18T16:15:59+00:00</id>
-    <title>Bill 214 (2024-2026) (Hawaiʻi County): Passed First Reading → Passed Second Reading</title>
-    <updated>2026-12-18T16:15:59+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138622&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Status: Passed First Reading → Passed Second Reading&lt;/p&gt;
-&lt;p&gt;Latest action: Council:  Bill 214 passes second &amp;amp; final reading - 12/16/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138622&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-213-2024-2026/2026-12-18T16:15:59+00:00</id>
-    <title>Bill 213 (2024-2026) (Hawaiʻi County): Passed First Reading → Passed Second Reading</title>
-    <updated>2026-12-18T16:15:59+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138620&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Status: Passed First Reading → Passed Second Reading&lt;/p&gt;
-&lt;p&gt;Latest action: Council:  Bill 213 passes second &amp;amp; final reading - 12/16/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1138620&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-207-2024-2026/2026-12-18T16:15:58+00:00</id>
-    <title>Bill 207 (2024-2026) (Hawaiʻi County): Council:  Bill 207, Draft 3, amended to Draft 4 - 12/16/2026</title>
-    <updated>2026-12-18T16:15:58+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140944&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Bill 207, Draft 3, amended to Draft 4 - 12/16/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140944&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-183-2024-2026/2026-12-18T16:15:56+00:00</id>
-    <title>Bill 183 (2024-2026) (Hawaiʻi County): Postponed → —</title>
-    <updated>2026-12-18T16:15:56+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140949&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDS CHAPTER 21, ARTICLES 1 AND 4, OF THE HAWAIʻI COUNTY CODE 1983 (2016 EDITION, AS AMENDED), RELATING TO SEWER SERVICE CHARGES&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Increases wastewater service rates and establishes a new service class with new service rates for hotels.&lt;/p&gt;
-&lt;p&gt;Status: Postponed → —&lt;/p&gt;
-&lt;p&gt;Latest action: Council:  Bill 183, Draft 2, amended to Draft 3 - 12/16/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140949&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-bill-170-2024-2026/2026-12-18T16:15:56+00:00</id>
-    <title>Bill 170 (2024-2026) (Hawaiʻi County): Passed First Reading → Passed Second Reading</title>
-    <updated>2026-12-18T16:15:56+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140453&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AMENDS CHAPTER 25, ARTICLE 1, OF THE HAWAIʻI COUNTY CODE 1983 (2016 EDITION, AS AMENDED), RELATING TO ZONING&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Distinguishes data centers from data processing facilities for zoning and land use purposes; defines “data center.”&lt;/p&gt;
-&lt;p&gt;Status: Passed First Reading → Passed Second Reading&lt;/p&gt;
-&lt;p&gt;Latest action: Council:  Bill 170, Draft 3, passes second &amp;amp; final reading - 12/16/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140453&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-resolution-4-2026-2028/2026-12-16T16:17:49+00:00</id>
-    <title>Resolution 4 (2026-2028) (Hawaiʻi County): Council:  Adopts Res. 4-27, Draft 2 - 12/7/2026</title>
-    <updated>2026-12-16T16:17:49+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140577&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Council:  Adopts Res. 4-27, Draft 2 - 12/7/2026&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140577&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-088/2026-12-11T16:17:28+00:00</id>
-    <title>New: Ordinance 2026-088 (Hawaiʻi County) — Enacted</title>
-    <updated>2026-12-11T16:17:28+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140517&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-07&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140517&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-087/2026-12-11T16:17:28+00:00</id>
-    <title>New: Ordinance 2026-087 (Hawaiʻi County) — Enacted</title>
-    <updated>2026-12-11T16:17:28+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140516&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-07&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140516&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-086/2026-12-11T16:17:27+00:00</id>
-    <title>New: Ordinance 2026-086 (Hawaiʻi County) — Enacted</title>
-    <updated>2026-12-11T16:17:27+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140515&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-07&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140515&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-085/2026-12-11T16:17:27+00:00</id>
-    <title>New: Ordinance 2026-085 (Hawaiʻi County) — Enacted</title>
-    <updated>2026-12-11T16:17:27+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140514&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-07&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140514&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-084/2026-12-11T16:17:26+00:00</id>
-    <title>New: Ordinance 2026-084 (Hawaiʻi County) — Enacted</title>
-    <updated>2026-12-11T16:17:26+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140513&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-07&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140513&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-083/2026-12-11T16:17:26+00:00</id>
-    <title>New: Ordinance 2026-083 (Hawaiʻi County) — Enacted</title>
-    <updated>2026-12-11T16:17:26+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140431&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-03&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140431&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:hawaii-appleseed.github.io,2026:hawaii-ordinance-2026-082/2026-12-11T16:17:26+00:00</id>
-    <title>New: Ordinance 2026-082 (Hawaiʻi County) — Enacted</title>
-    <updated>2026-12-11T16:17:26+00:00</updated>
-    <link rel="alternate" href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140430&amp;dbid=0"/>
-    <content type="html">&lt;p&gt;Latest action: Effective 2026-12-03&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://records.hawaiicounty.gov/WebLink/DocView.aspx?id=1140430&amp;amp;dbid=0"&gt;View on the council site&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
